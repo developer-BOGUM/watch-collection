@@ -4,131 +4,196 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#111719">
-  <meta name="description" content="나의 시계 구매 리스트와 매일 갱신되는 추천 시계를 한곳에서 확인하세요.">
-  <title>WATCH LOG — 나의 시계 컬렉션</title>
+  <meta name="description" content="시계 추천, 위시 리스트, 구매 리시트를 한곳에서 확인하는 개인 컬렉션.">
+  <title>WATCH LOG — 시계 컬렉션</title>
   <style>
-    :root{color-scheme:dark;--bg:#111719;--panel:#1c2426;--panel2:#222c2e;--line:#354144;--text:#f2f2e9;--muted:#aab5b1;--accent:#e7b978;--accent2:#fbdfb0;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Noto Sans KR",sans-serif}
-    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-size:16px;line-height:1.6}a{color:inherit}button,input{font:inherit}.wrap{max-width:1160px;margin:auto;padding:0 28px}
-    header{border-bottom:1px solid var(--line)}.top{display:flex;justify-content:space-between;align-items:center;min-height:74px;gap:20px}.brand{font-size:20px;font-weight:800;letter-spacing:.17em;text-decoration:none}.brand span{color:var(--accent)}nav{display:flex;gap:24px}nav a{font-size:14px;text-decoration:none;color:var(--muted)}nav a:hover,nav a:focus-visible{color:var(--accent)}
-    .hero{padding:78px 0 60px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(250px,.8fr);align-items:center;gap:40px}.eyebrow{margin:0 0 12px;color:var(--accent);font-size:14px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}.hero h1{font-size:clamp(38px,6vw,70px);line-height:1.12;letter-spacing:-.055em;margin:0 0 22px}.hero p.lead{max-width:570px;color:var(--muted);font-size:18px;margin:0}.hero-art{height:280px;border:1px solid var(--line);border-radius:24px;display:grid;place-items:center;background:radial-gradient(circle at center,#334548 0,#1a2325 58%,#172022 100%);overflow:hidden}.watch{width:150px;height:150px;border:12px solid #bd9362;border-radius:50%;position:relative;background:radial-gradient(circle,#213034 0 57%,#182124 58%);box-shadow:0 0 0 8px #283537,0 18px 50px #0b1012}.watch:before,.watch:after{content:"";position:absolute;left:47px;width:32px;height:110px;background:#a88053;z-index:-1}.watch:before{bottom:100%}.watch:after{top:100%}.hand{position:absolute;left:59px;top:59px;width:4px;background:var(--accent2);transform-origin:bottom;border-radius:3px}.hand.one{height:42px;transform:translateY(-40px) rotate(35deg)}.hand.two{height:32px;transform:translateY(-30px) rotate(126deg)}.pin{position:absolute;left:57px;top:57px;width:9px;height:9px;border-radius:50%;background:var(--accent2)}
-    .summary{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}.stat{border:1px solid var(--line);border-radius:12px;padding:12px 18px;min-width:130px;background:#1a2224}.stat strong{font-size:22px;color:var(--accent)}.stat span{display:block;color:var(--muted);font-size:13px}
-    main{padding-bottom:90px}.section{padding-top:46px;border-top:1px solid var(--line);margin-top:20px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:22px}.section h2{font-size:30px;letter-spacing:-.035em;margin:0}.section .intro{margin:6px 0 0;color:var(--muted)}.meta{color:var(--muted);font-size:14px}.search{width:min(100%,250px);border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:10px;padding:11px 14px;outline:none}.search:focus{border-color:var(--accent)}
-    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:23px;min-height:245px;display:flex;flex-direction:column}.card:hover{border-color:#697774}.card-image{height:170px;margin:-23px -23px 18px;display:grid;place-items:center;background:radial-gradient(circle at 50% 42%,#314043,#182123 75%);border-radius:15px 15px 0 0;overflow:hidden}.card-image img{width:100%;height:100%;object-fit:contain;padding:10px}.card-top{display:flex;align-items:center;justify-content:space-between;gap:10px}.tag{color:var(--accent);font-size:13px;font-weight:700;letter-spacing:.08em}.badge{border:1px solid #6a5741;color:var(--accent2);border-radius:100px;padding:3px 9px;font-size:12px}.card h3{font-size:22px;line-height:1.3;letter-spacing:-.025em;margin:24px 0 8px}.card p{color:var(--muted);margin:0 0 18px}.facts{display:grid;gap:6px;margin:0 0 20px;color:var(--muted);font-size:14px}.facts div{display:flex;gap:7px}.facts b{min-width:66px;color:var(--text);font-weight:600}.details{display:flex;justify-content:space-between;gap:10px;margin-top:auto;padding-top:15px;border-top:1px solid var(--line);font-size:14px}.details span{color:var(--muted)}.card a{color:var(--accent2);text-underline-offset:3px}.empty{grid-column:1/-1;border:1px dashed #526163;border-radius:16px;padding:36px;background:#182022;color:var(--muted)}.empty strong{display:block;color:var(--text);font-size:18px;margin-bottom:5px}.note{font-size:14px;color:var(--muted);margin:20px 0 0}footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:14px}
-    @media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:54px}.hero-art{height:190px}.watch{transform:scale(.72)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.wrap{padding:0 18px}.top{min-height:66px}.brand{font-size:17px}nav{gap:12px}nav a{font-size:13px}.hero{gap:28px}.hero p.lead{font-size:16px}.section-head{align-items:stretch;flex-direction:column}.search{width:100%}.grid{grid-template-columns:1fr}.card{min-height:215px}.hero-art{height:170px}}
+    :root{color-scheme:dark;--bg:#101617;--panel:#1b2425;--line:#344143;--text:#f3f2ea;--muted:#aeb9b7;--accent:#e7bb7b;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Noto Sans KR",sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-size:16px;line-height:1.55}button,input{font:inherit}a{color:inherit}.wrap{max-width:1180px;margin:auto;padding:0 28px}
+    .site-header{border-bottom:1px solid var(--line);background:#101617}.top{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:72px}.brand{font-weight:800;font-size:20px;letter-spacing:.17em;text-decoration:none;white-space:nowrap}.brand span{color:var(--accent)}.top-nav{display:flex;gap:22px}.top-nav a{text-decoration:none;color:var(--muted);font-size:14px;white-space:nowrap}.top-nav a:hover,.top-nav a:focus-visible{color:var(--accent)}
+    .hero{display:grid;grid-template-columns:1fr 1fr;margin:30px 0 60px;min-height:470px;border:1px solid #43624e;border-radius:22px;overflow:hidden;background:#263d32}.hero-copy{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:56px 52px;background:linear-gradient(110deg,#172a23 10%,#263d32 95%)}.hero-kicker{font-size:14px;font-weight:700;letter-spacing:.19em;color:#d6c4a0;margin:0 0 16px}.hero h1{font-size:clamp(37px,4.7vw,62px);line-height:1.05;letter-spacing:-.05em;margin:0}.hero-spec{font-size:17px;color:#d9e4db;margin:20px 0 30px}.hero-actions{display:flex;gap:9px;flex-wrap:wrap}.hero-actions a{border:1px solid #92a79a;border-radius:9px;padding:10px 14px;text-decoration:none;font-size:14px;font-weight:700;color:#f1f2e9}.hero-actions a:hover,.hero-actions a:focus-visible{background:#e7bb7b;color:#14201a;border-color:#e7bb7b}.hero-media{position:relative;min-height:470px;background:#426b50;display:grid;place-items:center}.hero-media img{width:100%;height:100%;max-height:500px;object-fit:contain;object-position:center}.hero-media small{position:absolute;bottom:15px;right:18px;background:#15221aa8;border-radius:5px;padding:3px 7px;font-size:12px;color:#e9eee7}
+    main{padding-bottom:95px}.tab-header{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:24px}.tab-header h2{font-size:30px;line-height:1.2;letter-spacing:-.035em;margin:0}.updated{font-size:14px;color:var(--muted)}.tabs{display:flex;gap:7px;border-bottom:1px solid var(--line);margin-bottom:28px;overflow-x:auto}.tab{appearance:none;border:0;background:none;color:var(--muted);padding:15px 20px;cursor:pointer;border-bottom:3px solid transparent;white-space:nowrap;font-weight:700;font-size:16px}.tab[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent)}.tab:hover,.tab:focus-visible{color:var(--text)}.tab:focus-visible,.hero-actions a:focus-visible,.top-nav a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.tab-count{display:inline-block;font-size:13px;font-weight:600;opacity:.85;margin-left:6px}.panel[hidden]{display:none}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.card{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel);display:flex;flex-direction:column}.card-photo{height:315px;background:radial-gradient(circle at 50% 45%,#334140,#1a2223 72%);display:grid;place-items:center;border-bottom:1px solid var(--line)}.card-photo img{width:100%;height:100%;object-fit:contain;padding:15px}.card-photo .no-photo{font-size:16px;color:var(--muted)}.card-body{padding:24px;display:flex;flex-direction:column;flex:1}.card-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand-label{color:var(--accent);font-size:13px;letter-spacing:.11em;font-weight:800}.status{font-size:13px;color:#f2d2a0;border:1px solid #71593e;border-radius:100px;padding:3px 10px}.card h3{font-size:24px;line-height:1.3;letter-spacing:-.025em;margin:13px 0 10px}.card p{color:var(--muted);margin:0 0 20px}.facts{display:grid;gap:9px;margin:0 0 22px}.fact{display:grid;grid-template-columns:86px 1fr;gap:10px;font-size:14px}.fact dt{color:var(--muted)}.fact dd{margin:0;color:var(--text)}.card-foot{display:flex;align-items:center;justify-content:space-between;gap:14px;border-top:1px solid var(--line);padding-top:17px;margin-top:auto}.price{font-weight:700;color:var(--accent);font-size:16px}.card-foot a{font-size:14px;color:#f3d49e;text-underline-offset:4px;white-space:nowrap}.empty{grid-column:1/-1;min-height:250px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:1px dashed #5a6b6d;border-radius:16px;background:#192123;padding:30px}.empty strong{font-size:20px}.empty span{font-size:15px;color:var(--muted);margin-top:7px}.note{color:var(--muted);font-size:14px;margin:20px 0 0}
+    footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:850px){.hero{grid-template-columns:1fr 1fr;min-height:380px}.hero-copy{padding:36px}.hero-media{min-height:380px}.top-nav{gap:12px}.top-nav a{font-size:13px}}
+    @media(max-width:670px){.wrap{padding:0 18px}.top{align-items:flex-start;flex-direction:column;padding:16px 0;gap:10px}.top-nav{width:100%;justify-content:space-between}.hero{grid-template-columns:1fr;margin:20px 0 42px}.hero-copy{padding:32px 26px}.hero h1{font-size:40px}.hero-spec{margin:14px 0 24px}.hero-media{min-height:300px;max-height:360px}.hero-media img{height:360px}.tab-header{align-items:start;flex-direction:column}.tabs{gap:0}.tab{padding:13px 14px;font-size:14px}.grid{grid-template-columns:1fr}.card-photo{height:300px}.card h3{font-size:22px}}
   </style>
 </head>
 <body>
-  <header><div class="wrap top"><a class="brand" href="#top">WATCH <span>LOG</span></a><nav aria-label="주요 메뉴"><a href="#purchases">구매 리스트</a><a href="#recommendations">추천 리스트</a></nav></div></header>
+  <header class="site-header"><div class="wrap top"><a class="brand" href="#top">WATCH <span>LOG</span></a><nav class="top-nav" aria-label="목록 바로가기"><a href="#recommendations">추천 리스트</a><a href="#wishlist">위시 리스트</a><a href="#receipts">구매 리시트</a></nav></div></header>
   <div class="wrap" id="top">
-    <section class="hero" aria-labelledby="hero-title"><div><p class="eyebrow">Personal watch collection</p><h1 id="hero-title">좋은 시계를<br>고르는 기록.</h1><p class="lead">마음에 담아둔 시계와 새롭게 발견한 후보를 한눈에 살펴보세요. 구매 리스트는 요청할 때 추가하고, 추천 리스트는 매일 새로 확인합니다.</p><div class="summary"><div class="stat"><strong id="purchase-count">0</strong><span>구매 리스트</span></div><div class="stat"><strong id="recommendation-count">0</strong><span>추천 후보</span></div></div></div><div class="hero-art" aria-hidden="true"><div class="watch"><i class="hand one"></i><i class="hand two"></i><i class="pin"></i></div></div></section>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="hero-kicker">ROLEX · 126000-0014</p>
+        <h1 id="hero-title">Oyster<br>Perpetual 36</h1>
+        <p class="hero-spec">블랙 다이얼 · 36mm</p>
+        <div class="hero-actions" aria-label="목록 바로가기"><a href="#recommendations">추천 리스트</a><a href="#wishlist">위시 리스트</a><a href="#receipts">구매 리시트</a></div>
+      </div>
+      <div class="hero-media"><img src="assets/rolex-op36-black.webp" alt="롤렉스 오이스터 퍼페츄얼 36 블랙 다이얼 공식 제품 사진"><small>사진: Rolex</small></div>
+    </section>
     <main>
-      <section id="purchases" class="section" aria-labelledby="purchases-title"><div class="section-head"><div><p class="eyebrow">My picks</p><h2 id="purchases-title">구매 리스트</h2><p class="intro">내가 직접 고른 시계를 모아둡니다.</p></div><input id="purchase-search" class="search" type="search" placeholder="브랜드 또는 모델 검색" aria-label="구매 리스트 검색"></div><div id="purchase-grid" class="grid" aria-live="polite"></div></section>
-      <section id="recommendations" class="section" aria-labelledby="recommendations-title"><div class="section-head"><div><p class="eyebrow">Daily finds</p><h2 id="recommendations-title">추천 리스트</h2><p class="intro">새로운 후보와 추천 이유, 확인한 출처를 함께 볼 수 있습니다.</p></div><span id="updated-at" class="meta"></span></div><div id="recommendation-grid" class="grid" aria-live="polite"></div><p class="note">가격과 재고는 바뀔 수 있으니 구매 전 판매 페이지에서 다시 확인해 주세요.</p></section>
+      <div class="tab-header"><h2>시계 목록</h2><span class="updated" id="updated-at"></span></div>
+      <div class="tabs" role="tablist" aria-label="시계 목록">
+        <button class="tab" type="button" role="tab" id="tab-recommendations" aria-controls="recommendations" aria-selected="true" tabindex="0" data-tab="recommendations">추천 리스트 <span class="tab-count" id="recommendation-count">0</span></button>
+        <button class="tab" type="button" role="tab" id="tab-wishlist" aria-controls="wishlist" aria-selected="false" tabindex="-1" data-tab="wishlist">위시 리스트 <span class="tab-count" id="wishlist-count">0</span></button>
+        <button class="tab" type="button" role="tab" id="tab-receipts" aria-controls="receipts" aria-selected="false" tabindex="-1" data-tab="receipts">구매 리시트 <span class="tab-count" id="receipt-count">0</span></button>
+      </div>
+      <section class="panel" id="recommendations" role="tabpanel" aria-labelledby="tab-recommendations"><div class="grid" id="recommendation-grid" aria-live="polite"></div><p class="note">가격·재고·반품 조건은 구매 전 판매 페이지에서 다시 확인해 주세요.</p></section>
+      <section class="panel" id="wishlist" role="tabpanel" aria-labelledby="tab-wishlist" hidden><div class="grid" id="wishlist-grid" aria-live="polite"></div></section>
+      <section class="panel" id="receipts" role="tabpanel" aria-labelledby="tab-receipts" hidden><div class="grid" id="receipt-grid" aria-live="polite"></div></section>
     </main>
   </div>
-  <footer><div class="wrap">WATCH LOG · 나의 시계 컬렉션</div></footer>
+  <footer><div class="wrap"><span>WATCH LOG · 시계 컬렉션</span><span>제품 사진: Rolex, Hamilton, Longines 공식 사이트</span></div></footer>
   <script>
-    const purchasesGrid = document.getElementById("purchase-grid");
-    const recommendationsGrid = document.getElementById("recommendation-grid");
-    let purchases = [];
-    function empty(container, title, detail) {
-      container.replaceChildren();
+    const ids = ["recommendations", "wishlist", "receipts"];
+    const tabs = ids.map(id => document.getElementById("tab-" + id));
+    const panels = ids.map(id => document.getElementById(id));
+    function activate(id, scroll) {
+      const next = ids.includes(id) ? id : ids[0];
+      ids.forEach((name, index) => {
+        const active = name === next;
+        tabs[index].setAttribute("aria-selected", active ? "true" : "false");
+        tabs[index].tabIndex = active ? 0 : -1;
+        panels[index].hidden = !active;
+      });
+      if (scroll) document.querySelector(".tabs").scrollIntoView({behavior:"smooth", block:"start"});
+    }
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener("click", event => {
+        const id = link.getAttribute("href").slice(1);
+        if (!ids.includes(id)) return;
+        event.preventDefault();
+        history.replaceState(null, "", "#" + id);
+        activate(id, true);
+      });
+    });
+    tabs.forEach((tab, index) => {
+      tab.addEventListener("click", () => {
+        const id = ids[index];
+        history.replaceState(null, "", "#" + id);
+        activate(id, false);
+      });
+      tab.addEventListener("keydown", event => {
+        let next = index;
+        if (event.key === "ArrowRight") next = (index + 1) % tabs.length;
+        else if (event.key === "ArrowLeft") next = (index + tabs.length - 1) % tabs.length;
+        else if (event.key === "Home") next = 0;
+        else if (event.key === "End") next = tabs.length - 1;
+        else return;
+        event.preventDefault();
+        tabs[next].click();
+        tabs[next].focus();
+      });
+    });
+    addEventListener("hashchange", () => activate(location.hash.slice(1), true));
+    activate(location.hash.slice(1), false);
+    function empty(grid, title, description) {
+      grid.replaceChildren();
       const box = document.createElement("div");
       box.className = "empty";
-      const heading = document.createElement("strong");
-      heading.textContent = title;
-      const description = document.createElement("span");
-      description.textContent = detail;
-      box.append(heading, description);
-      container.append(box);
+      const strong = document.createElement("strong");
+      strong.textContent = title;
+      const detail = document.createElement("span");
+      detail.textContent = description;
+      box.append(strong, detail);
+      grid.append(box);
     }
-    function addCard(container, item, recommended) {
-      const card = document.createElement("article");
-      card.className = "card";
-      const imageBox = document.createElement("div");
-      imageBox.className = "card-image";
-      if (item.image && /^assets\/[a-zA-Z0-9._/-]+\.svg$/.test(item.image)) {
-        const photo = document.createElement("img");
-        photo.src = item.image;
-        photo.alt = item.brand + " " + item.model + " 표현 이미지";
-        photo.loading = "lazy";
-        imageBox.append(photo);
+    function fact(list, label, value) {
+      if (!value) return;
+      const row = document.createElement("div");
+      row.className = "fact";
+      const name = document.createElement("dt");
+      name.textContent = label;
+      const content = document.createElement("dd");
+      content.textContent = value;
+      row.append(name, content);
+      list.append(row);
+    }
+    function card(item, type) {
+      const article = document.createElement("article");
+      article.className = "card";
+      const photo = document.createElement("div");
+      photo.className = "card-photo";
+      if (item.image && /^assets\/[a-zA-Z0-9._/-]+\.(webp|png|jpe?g|svg)$/.test(item.image)) {
+        const image = document.createElement("img");
+        image.src = item.image;
+        image.alt = (item.brand || "") + " " + (item.model || "") + " 제품 이미지";
+        image.loading = "lazy";
+        image.onerror = () => { photo.textContent = "이미지를 불러오지 못했습니다."; };
+        photo.append(image);
+      } else {
+        const label = document.createElement("span");
+        label.className = "no-photo";
+        label.textContent = "제품 이미지 준비 중";
+        photo.append(label);
       }
-      const top = document.createElement("div");
-      top.className = "card-top";
+      const body = document.createElement("div");
+      body.className = "card-body";
+      const head = document.createElement("div");
+      head.className = "card-head";
       const brand = document.createElement("span");
-      brand.className = "tag";
+      brand.className = "brand-label";
       brand.textContent = item.brand || "WATCH";
-      top.append(brand);
-      if (item.status && !recommended) {
-        const badge = document.createElement("span");
-        badge.className = "badge";
-        badge.textContent = item.status;
-        top.append(badge);
+      head.append(brand);
+      if (item.status) {
+        const status = document.createElement("span");
+        status.className = "status";
+        status.textContent = item.status;
+        head.append(status);
       }
-      const title = document.createElement("h3");
-      title.textContent = item.model || "이름 없는 시계";
-      const reason = document.createElement("p");
-      reason.textContent = recommended ? (item.reason || "") : (item.note || "");
-      const facts = document.createElement("div");
+      const name = document.createElement("h3");
+      name.textContent = item.model || "모델명 미기록";
+      const description = document.createElement("p");
+      description.textContent = type === "recommendations" ? (item.reason || "") : (item.note || "");
+      const facts = document.createElement("dl");
       facts.className = "facts";
-      if (recommended) {
-        [["규격",item.size],["방식",item.movement],["한국",item.korea],["구매 경로",item.purchaseRoute],["반품",item.returns]].forEach(([label,value]) => {
-          if (!value) return;
-          const row = document.createElement("div");
-          const name = document.createElement("b");
-          name.textContent = label;
-          const text = document.createElement("span");
-          text.textContent = value;
-          row.append(name,text);
-          facts.append(row);
-        });
+      fact(facts, "규격", item.size);
+      fact(facts, "러그투러그", item.lugToLug);
+      fact(facts, "무브먼트", item.movement);
+      if (type === "recommendations") {
+        fact(facts, "한국 구매", item.korea);
+        fact(facts, "구매 경로", item.purchaseRoute);
+        fact(facts, "반품", item.returns);
+      } else if (type === "receipts") {
+        fact(facts, "구매일", item.purchaseDate);
+        fact(facts, "구매처", item.seller);
       }
-      const details = document.createElement("div");
-      details.className = "details";
+      const foot = document.createElement("div");
+      foot.className = "card-foot";
       const price = document.createElement("span");
-      price.textContent = item.price || "가격 미기록";
-      details.append(price);
+      price.className = "price";
+      price.textContent = item.purchasePrice || item.price || "가격 미기록";
+      foot.append(price);
       if (item.url && /^https:\/\/[^ ]+$/i.test(item.url)) {
         const link = document.createElement("a");
         link.href = item.url;
         link.target = "_blank";
         link.rel = "noopener noreferrer";
-        link.textContent = recommended ? "출처 보기" : "상품 보기";
-        details.append(link);
+        link.textContent = type === "recommendations" ? "출처 보기" : "제품 보기";
+        foot.append(link);
       }
-      card.append(imageBox, top, title, reason, facts, details);
-      container.append(card);
+      body.append(head, name, description, facts, foot);
+      article.append(photo, body);
+      return article;
     }
-    async function loadJson(path) {
-      const response = await fetch(path, {cache:"no-store"});
-      if (!response.ok) throw new Error("목록을 불러오지 못했습니다.");
-      return response.json();
-    }
-    function renderPurchases(query) {
-      purchasesGrid.replaceChildren();
-      const term = query.trim().toLocaleLowerCase("ko");
-      const filtered = purchases.filter(item => (item.brand + " " + item.model).toLocaleLowerCase("ko").includes(term));
-      if (!filtered.length) empty(purchasesGrid, term ? "검색 결과가 없습니다." : "아직 등록된 시계가 없습니다.", term ? "다른 브랜드나 모델명으로 검색해 보세요." : "추가하고 싶은 시계를 채팅에서 알려주세요.");
-      else filtered.forEach(item => addCard(purchasesGrid, item, false));
-    }
-    document.getElementById("purchase-search").addEventListener("input", event => renderPurchases(event.target.value));
-    (async () => {
+    async function load(path, gridId, countId, type, emptyTitle, emptyDescription) {
+      const grid = document.getElementById(gridId);
       try {
-        const data = await loadJson("data/purchases.json");
-        purchases = Array.isArray(data.items) ? data.items : [];
-        document.getElementById("purchase-count").textContent = purchases.length;
-        renderPurchases("");
-      } catch (error) { empty(purchasesGrid, "목록을 불러오지 못했습니다.", "잠시 후 페이지를 새로고침해 주세요."); }
-      try {
-        const data = await loadJson("data/recommendations.json");
+        const response = await fetch(path, {cache:"no-store"});
+        if (!response.ok) throw new Error("load failed");
+        const data = await response.json();
         const items = Array.isArray(data.items) ? data.items : [];
-        document.getElementById("recommendation-count").textContent = items.length;
-        if (data.updatedAt) document.getElementById("updated-at").textContent = "마지막 확인: " + data.updatedAt;
-        if (!items.length) empty(recommendationsGrid, "추천 후보를 준비 중입니다.", "추천 기준을 정하면 첫 후보를 올리고 매일 갱신합니다.");
-        else items.forEach(item => addCard(recommendationsGrid, item, true));
-      } catch (error) { empty(recommendationsGrid, "추천 목록을 불러오지 못했습니다.", "잠시 후 페이지를 새로고침해 주세요."); }
-    })();
+        document.getElementById(countId).textContent = items.length;
+        grid.replaceChildren();
+        if (!items.length) empty(grid, emptyTitle, emptyDescription);
+        else items.forEach(item => grid.append(card(item, type)));
+        if (type === "recommendations" && data.updatedAt) document.getElementById("updated-at").textContent = "추천 확인: " + data.updatedAt;
+      } catch (error) {
+        empty(grid, "목록을 불러오지 못했습니다.", "잠시 후 새로고침해 주세요.");
+      }
+    }
+    load("data/recommendations.json", "recommendation-grid", "recommendation-count", "recommendations", "추천 후보가 없습니다.", "새 후보를 확인하고 있습니다.");
+    load("data/wishlist.json", "wishlist-grid", "wishlist-count", "wishlist", "위시 리스트가 비어 있습니다.", "담아둘 시계를 채팅에서 알려주세요.");
+    load("data/purchases.json", "receipt-grid", "receipt-count", "receipts", "구매 리시트가 비어 있습니다.", "구매한 시계를 알려주시면 기록해 둘게요.");
   </script>
 </body>
 </html>
