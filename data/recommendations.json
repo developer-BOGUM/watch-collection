@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29 19:28 KST",
+  "updatedAt": "2026-11-30 00:05 KST",
   "criteria": "2,000만 원 미만 · 오토매틱 50시간 이상 또는 허용된 솔라 · 수동 및 일반 배터리 쿼츠 제외 · 크기는 정보로만 표시 · 블루 다이얼·초침 등 비선호 색상은 표시 · 선호 다이얼: 블랙·베이지·살몬·순백",
   "items": [
     {
@@ -89,16 +89,32 @@
       "brand": "KUOE KYOTO",
       "model": "50시간 이상 오토매틱",
       "watchFor": "한국 공식몰에 판매되는 50시간 이상 신형만 확인. 해외 공식몰·직구 모델은 추천하지 않음",
-      "currentFinding": "ROYAL SMITH 90-006 글로벌 공식몰 예약 모델은 착용 후 구매할 예정으로 추천 비노출. 한국 공식몰에서 확인될 때까지 신규 추천 제외",
-      "sourceUrl": "https://kuoe-kr.com/"
+      "currentFinding": "2026-11-30 확인: 한국 공식몰 90-006 목록에 80시간/Miyota 9085 신형은 확인되지 않음. 39mm 블랙·아이보리 라지는 품절. 글로벌 예약 모델은 추천 비노출 유지",
+      "sourceUrl": "https://kuoe-kr.com/category/90-006/43/"
     },
     {
       "id": "movement-and-brand-watch",
       "brand": "CITIZEN · ORIENT · 기타",
       "model": "50시간 이상 신형 오토매틱·허용 솔라",
       "watchFor": "Sellita SW200-2 Power+, La Joux-Perret G100, Miyota 9085와 시티즌·오리엔트의 레퍼런스별 공식 파워리저브. 스와치그룹 신제품도 확인. 시티즌 Eco-Drive는 중앙 초침 없는 모델·메카솔라·스몰세컨즈만",
-      "currentFinding": "무브먼트명만으로 판단하지 않고 제품별 공식 사양과 초침·배터리 방식을 검증",
-      "sourceUrl": "https://citizen.jp/"
+      "currentFinding": "2026-11-30 확인: Citizen Series 8 831 신형은 42시간으로 제외. Orient 공식 뉴스의 최근 공지는 10월 6일이며 9월 가을/겨울 신제품 발표 이후 새 공지는 확인되지 않음. Miyota 9085·SW200-2 Power+·G100 신규 적용 제품은 레퍼런스별 재확인 필요",
+      "sourceUrl": "https://orient-watch.com/en/news/"
+    },
+    {
+      "id": "hamilton-jazzmaster-auto-40-2026",
+      "brand": "HAMILTON",
+      "model": "Jazzmaster Auto 40mm (2026)",
+      "watchFor": "신형 H-10 80시간 제품의 한국 공식 판매 개시 및 재고",
+      "currentFinding": "2026-11-30 확인: 한국 공식몰에 신상품, 80시간, ₩990,000~₩1,110,000으로 등록됐으나 목록은 입고 예정. 실제 구매 가능 재고 확인 전 추천 보류",
+      "sourceUrl": "https://www.hamiltonwatch.com/ko-kr/collection/jazzmaster.html?p=1"
+    },
+    {
+      "id": "oris-divers-sixty-five-calibre-400-38",
+      "brand": "ORIS",
+      "model": "Divers Sixty-Five Calibre 400 38mm",
+      "watchFor": "한국 공식몰 판매 및 재입고, 신규 색상",
+      "currentFinding": "2026-11-30 확인: 한국 공식몰 레퍼런스 01 400 7774 4057-07 8 19 18, 120시간, ₩5,650,000. 현재 재고 없음. 기존 모델의 재소개는 신제품으로 등록하지 않음",
+      "sourceUrl": "https://www.oris.ch/ko-KR/product/watch/divers/divers-sixty-five-calibre-400/01-400-7774-4057-07-8-19-18"
     }
   ]
 }
