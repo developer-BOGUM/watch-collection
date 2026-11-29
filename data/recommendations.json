@@ -65,26 +65,6 @@
       "visible": "N",
       "hiddenReason": "사용자 요청",
       "hiddenAt": "2026-11-29"
-    },
-    {
-      "id": "hamilton-h32435130",
-      "brand": "HAMILTON",
-      "model": "Jazzmaster Auto 40mm · H32435130",
-      "image": "https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/3/h32435130_soldier.png",
-      "imageCredit": "Hamilton",
-      "imageSourceUrl": "https://www.hamiltonwatch.com/en-int/h32435130-jazzmaster-auto.html",
-      "size": "40mm · 10mm · 알수없음",
-      "dial": "블랙",
-      "hands": "실버",
-      "band": "스틸 브레이슬릿 · 미세조절 확인되지 않음",
-      "movement": "오토매틱 · H-10 · 80시간",
-      "purchaseRoute": "해밀턴 코리아 공식 판매점 입고 문의",
-      "specialNotes": "국내 입고·가격 미확인",
-      "price": "리테일가 CHF 620 (약 ₩990,000)",
-      "url": "https://www.hamiltonwatch.com/en-int/h32435130-jazzmaster-auto.html",
-      "firstSeenAt": "2026-11-29",
-      "pinned": false,
-      "visible": "Y"
     }
   ],
   "watchTargets": [
