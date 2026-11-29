@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29 19:07 KST",
+  "updatedAt": "2026-11-29 19:11 KST",
   "criteria": "2,000만 원 미만 · 오토매틱 50시간 이상 또는 허용된 솔라 · 수동 및 일반 배터리 쿼츠 제외 · 36~38mm 우선 · 두께 10mm 미만 선호, 최대 13mm · 블루 다이얼·초침 등 비선호 색상은 표시 · 선호 다이얼: 블랙·베이지·살몬·순백",
   "items": [
     {
@@ -37,10 +37,12 @@
       "url": "https://www.longines.com/kr/p/watch-conquest-l3-720-4-02-6",
       "firstSeenAt": "2026-11-29",
       "pinned": false,
-      "visible": "Y",
+      "visible": "N",
       "imageCredit": "Longines",
       "imageSourceUrl": "https://www.longines.com/kr/p/watch-conquest-l3-720-4-02-6",
-      "specialNotes": "공식몰 무료 배송 안내"
+      "specialNotes": "공식몰 무료 배송 안내",
+      "hiddenReason": "사용자 요청",
+      "hiddenAt": "2026-11-29"
     },
     {
       "id": "kuoe-royal-smith-90-006-80h-ivory-35",
@@ -60,7 +62,9 @@
       "url": "https://www.kuoe-en.com/product-page/006rm-iv",
       "firstSeenAt": "2026-11-29",
       "pinned": false,
-      "visible": "Y"
+      "visible": "N",
+      "hiddenReason": "사용자 요청",
+      "hiddenAt": "2026-11-29"
     }
   ],
   "watchTargets": [
@@ -84,9 +88,9 @@
       "id": "kuoe-kyoto-automatic",
       "brand": "KUOE KYOTO",
       "model": "50시간 이상 오토매틱",
-      "watchFor": "35~39mm 신형 중 50시간 이상, 아이보리 등 선호 다이얼과 핸즈 색상 확인",
-      "currentFinding": "ROYAL SMITH 90-006의 35mm·39mm에 Miyota 9085와 약 80시간 적용. 아이보리 35mm는 블루 초침을 명시하고 추천. 한국 공식몰 판매 여부 지속 확인",
-      "sourceUrl": "https://www.kuoe-en.com/royal-smith-90-006-80-hrs"
+      "watchFor": "한국 공식몰에 판매되는 50시간 이상 신형만 확인. 해외 공식몰·직구 모델은 추천하지 않음",
+      "currentFinding": "ROYAL SMITH 90-006 글로벌 공식몰 예약 모델은 착용 후 구매할 예정으로 추천 비노출. 한국 공식몰에서 확인될 때까지 신규 추천 제외",
+      "sourceUrl": "https://kuoe-kr.com/"
     },
     {
       "id": "movement-and-brand-watch",
