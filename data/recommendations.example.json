@@ -1,6 +1,19 @@
 {
   "updatedAt": "YYYY-MM-DD HH:mm KST",
   "criteria": "2,000만 원 미만 · 오토매틱 50시간 이상 또는 허용된 솔라 · 수동 및 일반 배터리 쿼츠 제외 · 36~38mm 우선 · 두께 10mm 미만 선호, 최대 13mm · 시·분·초침 색상 통일 · 선호 다이얼: 블랙·베이지·살몬·순백·블루",
+  "_fieldGuide": {
+    "sources": "후보는 Instagram·MONOCHROME 등에서 찾고, 사양·가격·구매방법은 공식 제조사와 실제 판매처에서 검증",
+    "order": "items는 오래된 순서로 두고 신규 모델을 맨 끝에 추가. 화면은 최신 항목부터 표시",
+    "model": "한 모델당 JSON 한 항목. 색상 차이는 중복 항목으로 만들지 않음",
+    "size": "지름 · 두께 · 러그투러그 순서로 수치만 기입. 미확인 값은 알수없음",
+    "hands": "다이얼 색상 순서와 동일하게 적음. 추천은 시·분·초침 색상 통일 필수",
+    "band": "브레이슬릿 미세조절은 도구 없이 가능/도구 필요/없음/확인되지 않음 중 검증된 상태로 기입",
+    "purchaseRoute": "구매처 또는 구매방법만 기입. 배송·반품 조건은 specialNotes",
+    "price": "공식 원화 가격은 리테일가 ₩..., 해외 가격은 리테일가 $... (약 ₩...). 환율·관부가세 정보는 specialNotes",
+    "variantLinks": "여러 색상이면 dial과 hands를 같은 순서로 쉼표로 나열하고 [{dial,url}]로 각 제품 페이지 연결. 한 색상이면 생략",
+    "lifecycle": "visible=N은 삭제가 아니라 비노출 기록. 재등록 금지. firstSeenAt부터 30일 후 미고정 항목만 N으로 변경. pinned=true는 만료 제외",
+    "image": "실제 제품 HTTPS 이미지 또는 assets/ 경로. imageCredit은 사진 옆에 표시될 짧은 출처, imageSourceUrl은 원본 페이지"
+  },
   "items": [
     {
       "brand": "LONGINES",
@@ -9,28 +22,48 @@
       "movement": "오토매틱 · 72시간",
       "purchaseRoute": "론진 코리아 공식 온라인 부티크",
       "price": "리테일가 ₩5,000,000",
-      "imageCredit": "브랜드명",
+      "imageCredit": "Longines",
       "firstSeenAt": "YYYY-MM-DD",
       "pinned": false,
       "visible": "Y",
-      "id": "sample-model",
-      "model": "모델명 38mm",
-      "image": "https://example.com/watch-black.png",
+      "id": "longines-l16494526",
+      "model": "Conquest Heritage 38mm",
+      "image": "https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-conquest-heritage-l1-649-4-52-6-4d4dc7-hero.png?w=1200",
       "dial": "블랙, 블루",
-      "hands": "실버, 실버",
-      "url": "https://example.com/watch-black",
-      "imageSourceUrl": "https://example.com/watch-black",
+      "hands": "로즈 골드, 실버",
+      "url": "https://www.longines.com/kr/p/watch-conquest-heritage-l1-649-4-52-6",
+      "imageSourceUrl": "https://www.longines.com/kr/p/watch-conquest-heritage-l1-649-4-52-6",
       "specialNotes": "공식몰 무료 배송 안내",
       "variantLinks": [
         {
           "dial": "블랙",
-          "url": "https://example.com/watch-black"
+          "url": "https://www.longines.com/kr/p/watch-conquest-heritage-l1-649-4-52-6"
         },
         {
           "dial": "블루",
-          "url": "https://example.com/watch-blue"
+          "url": "https://www.longines.com/kr/p/watch-conquest-heritage-l1-649-4-92-6"
         }
       ]
+    },
+    {
+      "id": "longines-l37204026",
+      "brand": "LONGINES",
+      "model": "Conquest 38mm",
+      "image": "assets/longines-l37204026.webp",
+      "size": "38mm · 10.9mm · 46.8mm",
+      "dial": "그린",
+      "hands": "실버",
+      "band": "스틸 브레이슬릿 · 도구 없이 미세조절 불가",
+      "movement": "오토매틱 · 72시간",
+      "purchaseRoute": "론진 코리아 공식 온라인 부티크",
+      "price": "리테일가 ₩3,500,000",
+      "url": "https://www.longines.com/kr/p/watch-conquest-l3-720-4-02-6",
+      "firstSeenAt": "YYYY-MM-DD",
+      "pinned": false,
+      "visible": "Y",
+      "imageCredit": "Longines",
+      "imageSourceUrl": "https://www.longines.com/kr/p/watch-conquest-l3-720-4-02-6",
+      "specialNotes": "공식몰 무료 배송 안내"
     }
   ]
 }
