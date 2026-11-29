@@ -20,17 +20,32 @@ GitHub Pages 시계 컬렉션: [사이트 열기](https://developer-bogum.github
 - 오토매틱은 파워리저브 50시간 이상
 - 수동 와인딩 및 일반 배터리 쿼츠 제외
 - 솔라는 중앙 초침이 없거나 메카솔라·스몰 세컨즈 방식만 허용
-- 지름·두께·러그투러그는 정보로만 표시하고 크기로 추천을 제외하지 않음
+- 지름·두께·러그투러그·무게는 정보로만 표시하고 수치로 추천을 제외하지 않음
 - 블랙·베이지·살몬·순백 다이얼 선호. 블루 다이얼·초침은 추천 시 명시
 - 한국 구매 가능 여부와 원화 가격, 구매방법 확인. 무료 반품은 확인된 경우에만 표시
 - 직구는 한국 배송, 관부가세, 반품 배송 부담 확인
 - 시·분·초침 색상이 다르면 `hands`와 `specialNotes`에 표시
 
-인스타그램과 MONOCHROME Watches 등은 후보 탐색에 참고하고, 사양·가격·배송·반품은 제조사 또는 판매처 자료로 재확인합니다. 확인되지 않은 러그투러그 치수는 임의로 쓰지 않습니다. 규격에는 확인한 지름·두께·러그투러그를 묶어 표시하고, 다이얼·핸즈·밴드를 별도로 기록합니다. 공식 가격은 `리테일가`로 표시하고 해외 가격에는 괄호로 원화 환산액을 함께 적습니다. 다이얼 색상은 쉼표로 나열한 일반 텍스트로 저장합니다. 추천 갱신 시각은 `updatedAt`에 `YYYY-MM-DD HH:mm KST` 형식으로 기록합니다.
+인스타그램과 MONOCHROME Watches 등은 후보 탐색에 참고하고, 사양·가격·배송·반품은 제조사 또는 판매처 자료로 재확인합니다. 확인되지 않은 치수와 무게는 임의로 쓰지 않고 `알수없음`으로 표시합니다. 규격에는 지름(mm)·두께(mm)·러그투러그(mm)·무게(g)를 순서대로 묶어 표시하고, 다이얼·핸즈·밴드를 별도로 기록합니다. 공식 가격은 `리테일가`로 표시하고 해외 가격에는 괄호로 원화 환산액을 함께 적습니다. 다이얼 색상은 쉼표로 나열한 일반 텍스트로 저장합니다. 추천 갱신 시각은 `updatedAt`에 `YYYY-MM-DD HH:mm KST` 형식으로 기록합니다.
 
-감시할 브랜드와 무브먼트는 `watchTargets`에 기록하고, 추천 카드는 `items`에 추가합니다. 매일 9시 자동화는 `data/recommendations.json`만 수정합니다.
+감시할 브랜드와 무브먼트는 `watchTargets`에 기록하고, 추천 카드는 `items`에 추가합니다. 추천 자동화는 현재 중지되어 있습니다. 다시 실행할 때는 `data/recommendations.json`만 수정합니다.
 
 추천 항목은 `firstSeenAt`과 `visible`(`Y`/`N`)로 관리합니다. 최초 등록 후 30일이 지나면 관심 표시(`pinned: true`)가 없는 항목을 매일 오전 9시 갱신 때 `N`으로 바꾸어 화면에서 숨깁니다. 사용자가 삭제를 요청한 모델도 `N`으로 바꾸고 같은 파일에 보존하여 다시 추천하지 않습니다. `N` 항목의 이미지는 필요에 따라 정리할 수 있습니다.
+
+## 무게 확인 출처
+
+규격의 마지막 값은 제품과 표시된 밴드 구성의 무게입니다. 판매처 실측치는 브레이슬릿 길이에 따라 달라질 수 있어 `약`으로 표시했습니다. 확인되지 않은 모델은 `알수없음`으로 남겼습니다.
+
+- Longines Conquest Heritage 38mm 125g: https://www.fabioferro.eu/en/longines-conquest-heritage-38mm-4.html
+- Longines Conquest 38mm 122.7g: https://russelljewellers.com/products/longines-conquest-38mm-l3-720-4-02-6
+- Hamilton Jazzmaster Auto 40mm 140g: https://www.houseofwatches.co.uk/hamilton-mens-jazzmaster-black-dial-bracelet-watch-h32435130
+- Tudor Royal 36mm 살몬 약 125g: https://everywatch.com/tudor/royal/watch-34150842
+- Tudor Royal 36mm 실버 약 125g: https://everywatch.com/tudor/royal/watch-35045978
+- Citizen CA4764-57A 137g: https://citizen.jp/shop/collection/g/gCA4764-57A/
+- Longines Legend Diver 39mm 140.4g: https://bijouterie-sonderegger.ch/products/l3-764-4-90-7
+- Seiko HBC005 174g: https://store.seikowatches.com/collections/limited-edition/products/hbc005j
+- Hamilton Murph 38mm 브레이슬릿 약 146g: https://nanaple.com/en/collections/series-khaki-field/products/hamilton-khaki-field-murph-auto-38mm-automatic-watch-brand-mens-womens-hamilton-h70405130-analog-black-swiss-made-h70405130
+- Longines Elegant Collection 39mm 110.7g: https://www.jacques-tissot.ch/products/l4-812-4-11-6
 
 ## 제품 사진 출처
 
