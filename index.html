@@ -183,7 +183,14 @@
     async function load(path, gridId, countId, type, emptyTitle, emptyDescription) {
       const grid = document.getElementById(gridId);
       try {
-        const response = await fetch(path, {cache:"no-store"});
+        const freshUrl = "https://raw.githubusercontent.com/developer-BOGUM/watch-collection/main/" + path + "?v=" + Date.now();
+        let response;
+        try {
+          response = await fetch(freshUrl, {cache:"no-store"});
+          if (!response.ok) throw new Error("load failed");
+        } catch (_) {
+          response = await fetch(path, {cache:"no-store"});
+        }
         if (!response.ok) throw new Error("load failed");
         const data = await response.json();
         const rawItems = Array.isArray(data.items) ? (type === "recommendations" ? data.items.filter(item => item.visible !== "N") : data.items) : [];
@@ -197,9 +204,13 @@
         empty(grid, "목록을 불러오지 못했습니다.", "잠시 후 새로고침해 주세요.");
       }
     }
-    load("data/recommendations.json", "recommendation-grid", "recommendation-count", "recommendations", "추천 후보가 없습니다.", "새 후보를 확인하고 있습니다.");
-    load("data/wishlist.json", "wishlist-grid", "wishlist-count", "wishlist", "위시 리스트가 비어 있습니다.", "담아둘 시계를 채팅에서 알려주세요.");
-    load("data/purchases.json", "receipt-grid", "receipt-count", "receipts", "구매 리스트가 비어 있습니다.", "구매한 시계를 알려주시면 기록해 둘게요.");
+    function refreshLists() {
+      load("data/recommendations.json", "recommendation-grid", "recommendation-count", "recommendations", "추천 후보가 없습니다.", "새 후보를 확인하고 있습니다.");
+      load("data/wishlist.json", "wishlist-grid", "wishlist-count", "wishlist", "위시 리스트가 비어 있습니다.", "담아둘 시계를 채팅에서 알려주세요.");
+      load("data/purchases.json", "receipt-grid", "receipt-count", "receipts", "구매 리스트가 비어 있습니다.", "구매한 시계를 알려주시면 기록해 둘게요.");
+    }
+    refreshLists();
+    document.addEventListener("visibilitychange", () => { if (!document.hidden) refreshLists(); });
   </script>
 </body>
 </html>
