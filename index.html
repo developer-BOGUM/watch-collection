@@ -25,7 +25,7 @@
       <div class="hero-copy">
         <p class="hero-kicker">ROLEX · 126000-0014</p>
         <h1 id="hero-title">Oyster<br>Perpetual 36</h1>
-        <p class="hero-spec">블랙 다이얼 · 36mm</p>
+        <p class="hero-spec">블랙 다이얼 · 브레이슬릿 · 36mm</p>
         
       </div>
       <div class="hero-media"><img src="assets/rolex-op36-black.webp" alt="롤렉스 오이스터 퍼페츄얼 36 블랙 다이얼 공식 제품 사진"><small>사진: Rolex</small></div>
@@ -113,7 +113,7 @@
       article.className = "card";
       const photo = document.createElement("div");
       photo.className = "card-photo";
-      if (item.image && /^assets\/[a-zA-Z0-9._/-]+\.(webp|png|jpe?g|svg)$/.test(item.image)) {
+      if (item.image && (/^assets\/[a-zA-Z0-9._/-]+\.(webp|png|jpe?g|svg)$/.test(item.image) || item.image.startsWith("https://"))) {
         const image = document.createElement("img");
         image.src = item.image;
         image.alt = (item.brand || "") + " " + (item.model || "") + " 제품 이미지";
