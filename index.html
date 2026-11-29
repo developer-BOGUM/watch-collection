@@ -180,7 +180,7 @@
         const response = await fetch(path, {cache:"no-store"});
         if (!response.ok) throw new Error("load failed");
         const data = await response.json();
-        const items = Array.isArray(data.items) ? data.items : [];
+        const items = Array.isArray(data.items) ? (type === "recommendations" ? data.items.filter(item => item.visible !== "N") : data.items) : [];
         document.getElementById(countId).textContent = items.length;
         grid.replaceChildren();
         if (!items.length) empty(grid, emptyTitle, emptyDescription);
