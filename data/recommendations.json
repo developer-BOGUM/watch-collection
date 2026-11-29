@@ -16,7 +16,8 @@
       "price": "국내 리테일가 ₩3,500,000",
       "url": "https://www.longines.com/kr/p/watch-conquest-l3-720-4-02-6",
       "firstSeenAt": "2026-11-29",
-      "pinned": false
+      "pinned": false,
+      "visible": "Y"
     }
   ]
 }
