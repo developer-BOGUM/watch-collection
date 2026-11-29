@@ -10,11 +10,11 @@
     "band": "브레이슬릿 미세조절은 도구 없이 가능/도구 필요/없음/확인되지 않음 중 검증된 상태로 기입",
     "purchaseRoute": "구매처 또는 구매방법만 기입. 배송·반품 조건은 specialNotes",
     "price": "공식 원화 가격은 리테일가 ₩..., 해외 가격은 리테일가 $... (약 ₩...). 환율·관부가세 정보는 specialNotes",
-    "variantLinks": "여러 색상이면 dial과 hands를 같은 순서로 쉼표로 나열하고 [{dial,url}]로 각 제품 페이지 연결. 한 색상이면 생략",
     "lifecycle": "visible=N은 삭제가 아니라 비노출 기록. 재등록 금지. firstSeenAt부터 30일 후 미고정 항목만 N으로 변경. pinned=true는 만료 제외",
     "image": "실제 제품 HTTPS 이미지 또는 assets/ 경로. imageCredit은 사진 옆에 표시될 짧은 출처, imageSourceUrl은 원본 페이지",
     "updatedAt": "실제 추천 검토·업로드 시각을 YYYY-MM-DD HH:mm KST 형식으로 기록. 자동 갱신과 수동 수정 모두 적용",
-    "watchTargets": "감시할 브랜드·모델·무브먼트의 watchFor, currentFinding, sourceUrl 기록. 매일 공식 사양으로 재검증하고, 실제 추천 항목은 items에 추가"
+    "watchTargets": "감시할 브랜드·모델·무브먼트의 watchFor, currentFinding, sourceUrl 기록. 매일 공식 사양으로 재검증하고, 실제 추천 항목은 items에 추가",
+    "dial": "한 모델의 색상이 여럿이면 '블랙, 블루'처럼 쉼표로 나열. 다이얼에는 제품 링크를 넣지 않음"
   },
   "items": [
     {
@@ -35,17 +35,7 @@
       "hands": "로즈 골드, 실버",
       "url": "https://www.longines.com/kr/p/watch-conquest-heritage-l1-649-4-52-6",
       "imageSourceUrl": "https://www.longines.com/kr/p/watch-conquest-heritage-l1-649-4-52-6",
-      "specialNotes": "공식몰 무료 배송 안내",
-      "variantLinks": [
-        {
-          "dial": "블랙",
-          "url": "https://www.longines.com/kr/p/watch-conquest-heritage-l1-649-4-52-6"
-        },
-        {
-          "dial": "블루",
-          "url": "https://www.longines.com/kr/p/watch-conquest-heritage-l1-649-4-92-6"
-        }
-      ]
+      "specialNotes": "공식몰 무료 배송 안내"
     },
     {
       "id": "longines-l37204026",
