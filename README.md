@@ -4,7 +4,7 @@
 
 ## 사이트 공개하기
 
-GitHub 저장소의 **Settings → Pages → Build and deployment**에서 **Source: Deploy from a branch**, **Branch: main**, **Folder: /(root)**를 선택해 저장합니다. 첫 배포가 완료되면 Pages 화면에 공개 URL이 표시됩니다. 사이트 파일은 저장소 루트의 `index.html`입니다.
+GitHub 저장소의 **Settings → Pages → Build and deployment**에서 **Source: GitHub Actions**를 선택해 저장합니다. 이후 `.github/workflows/pages.yml`의 배포 작업을 다시 실행하거나 `main`에 변경 사항을 커밋하면 배포됩니다. 첫 배포가 완료되면 Pages 화면에 공개 URL이 표시됩니다. 사이트 파일은 저장소 루트의 `index.html`입니다.
 
 ## 목록 구조
 
