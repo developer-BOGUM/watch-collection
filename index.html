@@ -158,8 +158,8 @@
       fact(facts, "핸즈", item.hands, true);
       fact(facts, "밴드", item.band);
       fact(facts, "무브먼트", item.movement);
-      if (type === "recommendations") {
-        fact(facts, "구매 경로", item.purchaseRoute, true);
+      if (type !== "receipts") {
+        fact(facts, "구매방법", item.purchaseRoute, true);
       } else if (type === "receipts") {
         fact(facts, "구매일", item.purchaseDate);
         fact(facts, "구매처", item.seller);
