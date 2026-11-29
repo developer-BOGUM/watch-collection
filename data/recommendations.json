@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29 KST",
+  "updatedAt": "2026-11-29 19:03 KST",
   "criteria": "2,000만 원 미만 · 오토매틱 50시간 이상 또는 허용된 솔라 · 수동 및 일반 배터리 쿼츠 제외 · 36~38mm 우선 · 두께 10mm 미만 선호, 최대 13mm · 시·분·초침 색상 통일 · 선호 다이얼: 블랙·베이지·살몬·순백·블루",
   "items": [
     {
@@ -51,6 +51,32 @@
       "imageCredit": "Longines",
       "imageSourceUrl": "https://www.longines.com/kr/p/watch-conquest-l3-720-4-02-6",
       "specialNotes": "공식몰 무료 배송 안내"
+    }
+  ],
+  "watchTargets": [
+    {
+      "id": "tag-heuer-carrera",
+      "brand": "TAG HEUER",
+      "model": "Carrera · Carrera Date",
+      "watchFor": "36~38mm 오토매틱, 파워리저브 50시간 이상인 정확한 레퍼런스",
+      "currentFinding": "현재 확인한 Carrera Date 36mm WBN2310.BA0001은 42시간. 구형 56시간 안내와 혼동하지 않도록 레퍼런스별 공식 사양 재확인",
+      "sourceUrl": "https://www.tagheuer.com/us/en/timepieces/collections/tag-heuer-carrera/36-mm-calibre-7-automatic/WBN2310.BA0001.html"
+    },
+    {
+      "id": "junghans-max-bill-automatic",
+      "brand": "JUNGHANS",
+      "model": "max bill Automatic 38mm",
+      "watchFor": "38mm 오토매틱, 파워리저브 50시간 이상인 신형",
+      "currentFinding": "현재 확인한 J800.1 모델은 38시간",
+      "sourceUrl": "https://junghans.de/en/watches/junghans-max-bill/max-bill-automatic/max-bill-automatic-4"
+    },
+    {
+      "id": "kuoe-kyoto-automatic",
+      "brand": "KUOE KYOTO",
+      "model": "50시간 이상 오토매틱",
+      "watchFor": "선호 크기·다이얼·핸즈 색상 조건을 충족하는 50시간 이상 신형",
+      "currentFinding": "ROYAL SMITH 90-006은 이미 80시간, 35mm·39mm로 출시. 블루 스틸 초침 때문에 현재 핸즈 색상 선호와 별도 검토",
+      "sourceUrl": "https://www.kuoe-en.com/royal-smith-90-006-80-hrs"
     }
   ]
 }
