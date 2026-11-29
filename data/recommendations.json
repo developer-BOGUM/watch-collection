@@ -14,12 +14,13 @@
       "pinned": false,
       "visible": "Y",
       "id": "longines-l16494526",
-      "model": "Conquest Heritage 38mm · L1.649.4.52.6",
+      "model": "Conquest Heritage 38mm",
       "image": "https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-conquest-heritage-l1-649-4-52-6-4d4dc7-hero.png?w=1200",
       "dial": "블랙",
       "hands": "로즈 골드",
       "url": "https://www.longines.com/kr/p/watch-conquest-heritage-l1-649-4-52-6",
-      "imageSourceUrl": "https://www.longines.com/kr/p/watch-conquest-heritage-l1-649-4-52-6"
+      "imageSourceUrl": "https://www.longines.com/kr/p/watch-conquest-heritage-l1-649-4-52-6",
+      "familyId": "longines-conquest-heritage-38"
     },
     {
       "brand": "LONGINES",
@@ -33,17 +34,18 @@
       "pinned": false,
       "visible": "Y",
       "id": "longines-l16494926",
-      "model": "Conquest Heritage 38mm · L1.649.4.92.6",
+      "model": "Conquest Heritage 38mm",
       "image": "https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-conquest-heritage-l1-649-4-92-6-fd8f30-hero.png?w=1200",
       "dial": "블루",
       "hands": "실버",
       "url": "https://www.longines.com/kr/p/watch-conquest-heritage-l1-649-4-92-6",
-      "imageSourceUrl": "https://www.longines.com/kr/p/watch-conquest-heritage-l1-649-4-92-6"
+      "imageSourceUrl": "https://www.longines.com/kr/p/watch-conquest-heritage-l1-649-4-92-6",
+      "familyId": "longines-conquest-heritage-38"
     },
     {
       "id": "longines-l37204026",
       "brand": "LONGINES",
-      "model": "Conquest 38mm · L3.720.4.02.6",
+      "model": "Conquest 38mm",
       "image": "assets/longines-l37204026.webp",
       "size": "38mm · 두께 10.9mm · 러그투러그 46.8mm",
       "dial": "그린",
