@@ -203,7 +203,7 @@
         grid.replaceChildren();
         if (!items.length) empty(grid, emptyTitle, emptyDescription);
         else items.forEach(item => grid.append(card(item, type)));
-        if (type === "recommendations" && data.updatedAt) document.getElementById("updated-at").textContent = "추천 확인: " + data.updatedAt;
+        if (type === "recommendations" && data.updatedAt) document.getElementById("updated-at").textContent = "추천 업데이트: " + data.updatedAt;
       } catch (error) {
         empty(grid, "목록을 불러오지 못했습니다.", "잠시 후 새로고침해 주세요.");
       }
