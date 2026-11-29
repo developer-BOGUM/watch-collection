@@ -120,7 +120,7 @@
         image.loading = "lazy";
         image.onerror = () => { photo.textContent = "이미지를 불러오지 못했습니다."; };
         photo.append(image);
-        if (item.imageCredit && item.imageSourceUrl && /^https:\\/\\/[^ ]+$/i.test(item.imageSourceUrl)) {
+        if (item.imageCredit && item.imageSourceUrl && item.imageSourceUrl.startsWith("https://")) {
           const credit = document.createElement("a");
           credit.className = "photo-credit";
           credit.href = item.imageSourceUrl;
