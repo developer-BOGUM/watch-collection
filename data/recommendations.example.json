@@ -13,15 +13,24 @@
       "firstSeenAt": "YYYY-MM-DD",
       "pinned": false,
       "visible": "Y",
-      "id": "sample-model-variant-black",
-      "model": "Conquest Heritage 38mm",
+      "id": "sample-model",
+      "model": "모델명 38mm",
       "image": "https://example.com/watch-black.png",
-      "dial": "블랙",
-      "hands": "로즈 골드",
+      "dial": "블랙, 블루",
+      "hands": "실버, 실버",
       "url": "https://example.com/watch-black",
       "imageSourceUrl": "https://example.com/watch-black",
-      "familyId": "sample-model",
-      "specialNotes": "공식몰 무료 배송 안내"
+      "specialNotes": "공식몰 무료 배송 안내",
+      "variantLinks": [
+        {
+          "dial": "블랙",
+          "url": "https://example.com/watch-black"
+        },
+        {
+          "dial": "블루",
+          "url": "https://example.com/watch-blue"
+        }
+      ]
     }
   ]
 }
