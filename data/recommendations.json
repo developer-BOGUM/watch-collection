@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29 19:03 KST",
-  "criteria": "2,000만 원 미만 · 오토매틱 50시간 이상 또는 허용된 솔라 · 수동 및 일반 배터리 쿼츠 제외 · 36~38mm 우선 · 두께 10mm 미만 선호, 최대 13mm · 시·분·초침 색상 통일 · 선호 다이얼: 블랙·베이지·살몬·순백·블루",
+  "updatedAt": "2026-11-29 19:07 KST",
+  "criteria": "2,000만 원 미만 · 오토매틱 50시간 이상 또는 허용된 솔라 · 수동 및 일반 배터리 쿼츠 제외 · 36~38mm 우선 · 두께 10mm 미만 선호, 최대 13mm · 블루 다이얼·초침 등 비선호 색상은 표시 · 선호 다이얼: 블랙·베이지·살몬·순백",
   "items": [
     {
       "brand": "LONGINES",
@@ -51,6 +51,26 @@
       "imageCredit": "Longines",
       "imageSourceUrl": "https://www.longines.com/kr/p/watch-conquest-l3-720-4-02-6",
       "specialNotes": "공식몰 무료 배송 안내"
+    },
+    {
+      "id": "kuoe-royal-smith-90-006-80h-ivory-35",
+      "brand": "KUOE KYOTO",
+      "model": "Royal Smith 90-006 80 hrs",
+      "image": "https://static.wixstatic.com/media/0820ab_dfda3d84d1214e7b96de13bc588c6c13~mv2.png/v1/fill/w_1500%2Ch_1500%2Cal_c%2Cq_95%2Cenc_avif%2Cquality_auto/0820ab_dfda3d84d1214e7b96de13bc588c6c13~mv2.png",
+      "imageCredit": "KUOE KYOTO",
+      "imageSourceUrl": "https://www.kuoe-en.com/product-page/006rm-iv",
+      "size": "35mm · 10.8mm · 42mm",
+      "dial": "아이보리",
+      "hands": "시·분침 실버 · 초침 블루",
+      "band": "브라운 이탈리아 가죽 스트랩",
+      "movement": "오토매틱 · Miyota 9085 · 약 80시간",
+      "purchaseRoute": "KUOE 한국 공식몰 입고 확인 → 미판매 시 KUOE 글로벌 공식몰 직구",
+      "specialNotes": "블루 초침(비선호) · 예약 판매, 2027년 2월부터 발송 예정",
+      "price": "리테일가 $990 (약 ₩1,327,000)",
+      "url": "https://www.kuoe-en.com/product-page/006rm-iv",
+      "firstSeenAt": "2026-11-29",
+      "pinned": false,
+      "visible": "Y"
     }
   ],
   "watchTargets": [
@@ -74,9 +94,17 @@
       "id": "kuoe-kyoto-automatic",
       "brand": "KUOE KYOTO",
       "model": "50시간 이상 오토매틱",
-      "watchFor": "선호 크기·다이얼·핸즈 색상 조건을 충족하는 50시간 이상 신형",
-      "currentFinding": "ROYAL SMITH 90-006은 이미 80시간, 35mm·39mm로 출시. 블루 스틸 초침 때문에 현재 핸즈 색상 선호와 별도 검토",
+      "watchFor": "35~39mm 신형 중 50시간 이상, 아이보리 등 선호 다이얼과 핸즈 색상 확인",
+      "currentFinding": "ROYAL SMITH 90-006의 35mm·39mm에 Miyota 9085와 약 80시간 적용. 아이보리 35mm는 블루 초침을 명시하고 추천. 한국 공식몰 판매 여부 지속 확인",
       "sourceUrl": "https://www.kuoe-en.com/royal-smith-90-006-80-hrs"
+    },
+    {
+      "id": "movement-and-brand-watch",
+      "brand": "CITIZEN · ORIENT · 기타",
+      "model": "50시간 이상 신형 오토매틱·허용 솔라",
+      "watchFor": "Sellita SW200-2 Power+, La Joux-Perret G100, Miyota 9085와 시티즌·오리엔트의 레퍼런스별 공식 파워리저브. 스와치그룹 신제품도 확인. 시티즌 Eco-Drive는 중앙 초침 없는 모델·메카솔라·스몰세컨즈만",
+      "currentFinding": "무브먼트명만으로 판단하지 않고 제품별 공식 사양과 초침·배터리 방식을 검증",
+      "sourceUrl": "https://citizen.jp/"
     }
   ]
 }
