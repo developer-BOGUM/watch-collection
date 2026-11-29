@@ -191,23 +191,6 @@
       article.append(photo, body);
       return article;
     }
-    function groupRecommendations(items) {
-      const groups = new Map();
-      items.forEach(item => {
-        const key = item.familyId || item.id;
-        if (!groups.has(key)) groups.set(key, []);
-        groups.get(key).push(item);
-      });
-      return [...groups.values()].map(group => {
-        if (group.length === 1) return group[0];
-        return {
-          ...group[0],
-          dial: group.map(item => item.dial).join(", "),
-          hands: group.map(item => item.hands).join(", "),
-          variantLinks: group.map(item => ({dial: item.dial, url: item.url}))
-        };
-      });
-    }
     async function load(path, gridId, countId, type, emptyTitle, emptyDescription) {
       const grid = document.getElementById(gridId);
       try {
@@ -215,7 +198,7 @@
         if (!response.ok) throw new Error("load failed");
         const data = await response.json();
         const rawItems = Array.isArray(data.items) ? (type === "recommendations" ? data.items.filter(item => item.visible !== "N") : data.items) : [];
-        const items = type === "recommendations" ? groupRecommendations(rawItems).reverse() : [...rawItems].reverse();
+        const items = [...rawItems].reverse();
         document.getElementById(countId).textContent = items.length;
         grid.replaceChildren();
         if (!items.length) empty(grid, emptyTitle, emptyDescription);
