@@ -16,33 +16,21 @@
       "id": "longines-l16494526",
       "model": "Conquest Heritage 38mm",
       "image": "https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-conquest-heritage-l1-649-4-52-6-4d4dc7-hero.png?w=1200",
-      "dial": "블랙",
-      "hands": "로즈 골드",
+      "dial": "블랙, 블루",
+      "hands": "로즈 골드, 실버",
       "url": "https://www.longines.com/kr/p/watch-conquest-heritage-l1-649-4-52-6",
       "imageSourceUrl": "https://www.longines.com/kr/p/watch-conquest-heritage-l1-649-4-52-6",
-      "familyId": "longines-conquest-heritage-38",
-      "specialNotes": "공식몰 무료 배송 안내"
-    },
-    {
-      "brand": "LONGINES",
-      "size": "38mm · 10.8mm · 45.6mm",
-      "band": "스틸 브레이슬릿 · 미세조절 가능(도구 사용 여부 미확인)",
-      "movement": "오토매틱 · 72시간",
-      "purchaseRoute": "론진 코리아 공식 온라인 부티크",
-      "price": "리테일가 ₩5,000,000",
-      "imageCredit": "Longines",
-      "firstSeenAt": "2026-11-29",
-      "pinned": false,
-      "visible": "Y",
-      "id": "longines-l16494926",
-      "model": "Conquest Heritage 38mm",
-      "image": "https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-conquest-heritage-l1-649-4-92-6-fd8f30-hero.png?w=1200",
-      "dial": "블루",
-      "hands": "실버",
-      "url": "https://www.longines.com/kr/p/watch-conquest-heritage-l1-649-4-92-6",
-      "imageSourceUrl": "https://www.longines.com/kr/p/watch-conquest-heritage-l1-649-4-92-6",
-      "familyId": "longines-conquest-heritage-38",
-      "specialNotes": "공식몰 무료 배송 안내"
+      "specialNotes": "공식몰 무료 배송 안내",
+      "variantLinks": [
+        {
+          "dial": "블랙",
+          "url": "https://www.longines.com/kr/p/watch-conquest-heritage-l1-649-4-52-6"
+        },
+        {
+          "dial": "블루",
+          "url": "https://www.longines.com/kr/p/watch-conquest-heritage-l1-649-4-92-6"
+        }
+      ]
     },
     {
       "id": "longines-l37204026",
