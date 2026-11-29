@@ -3,18 +3,36 @@
     {
       "id": "rolex-126000-0014",
       "brand": "ROLEX",
-      "model": "Oyster Perpetual 36 · 126000-0014",
+      "model": "Oyster Perpetual 36",
       "image": "assets/rolex-op36-cutout.png",
-      "size": "36mm",
+      "size": "36mm · 알 수 없음 · 알 수 없음",
       "dial": "블랙",
       "hands": "실버",
-      "band": "오이스터스틸 브레이슬릿 · 이지링크 5mm 연장",
+      "band": "오이스터스틸 브레이슬릿 · 도구 없이 이지링크 5mm 연장",
       "movement": "오토매틱 · 칼리버 3230 · 약 70시간",
-      "price": "국내 리테일가 ₩10,360,000",
+      "price": "리테일가 ₩10,360,000",
       "url": "https://www.rolex.com/ko-kr/watches/oyster-perpetual/m126000-0014",
       "imageCredit": "Rolex",
       "imageSourceUrl": "https://www.robertgatwardjewellers.co.uk/products/oyster-perpetual-36-m126000-0014",
-      "purchaseRoute": "롤렉스 공식 판매점에서 구매"
+      "purchaseRoute": "롤렉스 공식 판매점",
+      "specialNotes": "-"
+    },
+    {
+      "id": "christopher-ward-c63-sealander-auto-36-white",
+      "brand": "CHRISTOPHER WARD",
+      "model": "C63 Sealander Automatic 36mm",
+      "image": "https://shop.timeandtidewatches.com/cdn/shop/files/C63-36ADA4-S00W0-VC_Picture_1.jpg?v=1777946752",
+      "imageCredit": "Time+Tide",
+      "imageSourceUrl": "https://shop.timeandtidewatches.com/products/christopher-ward-sealander-automatic-36mm-white",
+      "size": "36mm · 10.6mm · 42mm",
+      "dial": "화이트",
+      "hands": "블랙",
+      "band": "카멜 가죽 스트랩",
+      "movement": "오토매틱 · 60~65시간",
+      "purchaseMethod": "Time+Tide 해외 구매",
+      "specialNotes": "한화 환산은 환율 약 ₩1,340/$ 기준 · 관부가세·배송비 제외",
+      "price": "리테일가 $1,150 (한화 예상 약 ₩1,540,000)",
+      "url": "https://shop.timeandtidewatches.com/products/christopher-ward-sealander-automatic-36mm-white"
     }
   ]
 }

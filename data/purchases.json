@@ -7,15 +7,33 @@
       "image": "https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2026/03/26/21/09/HBC005J1/HBC005J1.png?mh=1200&mw=1200",
       "imageCredit": "Seiko",
       "imageSourceUrl": "https://www.seikowatches.com/kr-ko/products/prospex/hbc005j1",
-      "size": "40mm · 두께 13mm · 러그투러그 46.4mm",
+      "size": "40mm · 13mm · 46.4mm",
       "dial": "실버 화이트 · 블루 베젤",
       "hands": "실버(초침 블루)",
-      "band": "스틸 브레이슬릿 · 슬라이드 조절",
+      "band": "스틸 브레이슬릿 · 슬라이드 조절(도구 사용 여부 미확인)",
       "movement": "오토매틱 · 72시간",
       "purchaseMethod": "롯데백화점 부산본점",
       "url": "https://www.seikowatches.com/kr-ko/products/prospex/hbc005j1",
-      "price": "국내 리테일가 ₩2,520,000",
-      "priceSourceUrl": "https://m.seikoboutique.co.kr/goods/goods_view.php?goodsNo=1000002399"
+      "price": "리테일가 ₩2,520,000",
+      "priceSourceUrl": "https://m.seikoboutique.co.kr/goods/goods_view.php?goodsNo=1000002399",
+      "specialNotes": "-"
+    },
+    {
+      "id": "hamilton-khaki-field-murph-38",
+      "brand": "HAMILTON",
+      "model": "Khaki Field Murph 38mm",
+      "image": "https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70405130.png",
+      "imageCredit": "Hamilton",
+      "imageSourceUrl": "https://www.hamiltonwatch.com/ko-kr/h70405130-khaki-field-murph-auto.html",
+      "size": "38mm · 11.1mm · 알 수 없음",
+      "dial": "블랙",
+      "hands": "실버",
+      "band": "정품 스틸 브레이슬릿 · 정품 가죽 스트랩",
+      "movement": "오토매틱 · 80시간",
+      "purchaseMethod": "롯데백화점 부산광복점",
+      "specialNotes": "정품 브레이슬릿과 정품 가죽 스트랩 함께 구매 · 브레이슬릿 미세조절은 도구 필요",
+      "price": "리테일가 ₩1,700,000 (브레이슬릿 구성)",
+      "url": "https://www.hamiltonwatch.com/ko-kr/h70405130-khaki-field-murph-auto.html"
     }
   ]
 }
