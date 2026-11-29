@@ -1,3 +1,19 @@
 {
-  "items": []
+  "items": [
+    {
+      "id": "seiko-hbc005",
+      "brand": "SEIKO",
+      "model": "Prospex 1965 Heritage Diver · HBC005",
+      "image": "https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2026/03/26/21/09/HBC005J1/HBC005J1.png?mh=1200&mw=1200",
+      "imageCredit": "Seiko",
+      "imageSourceUrl": "https://www.seikowatches.com/us-en/products/prospex/hbc005j1",
+      "size": "40mm · 두께 13mm · 러그투러그 46.4mm",
+      "dial": "실버 화이트 · 블루 베젤",
+      "hands": "시·분침 실버 · 초침 블루",
+      "band": "스틸 브레이슬릿 · 슬라이드 조절",
+      "movement": "오토매틱 · 72시간",
+      "purchaseMethod": "롯데백화점 부산본점에서 구매",
+      "url": "https://www.seikowatches.com/us-en/products/prospex/hbc005j1"
+    }
+  ]
 }
