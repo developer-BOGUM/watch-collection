@@ -1,18 +1,20 @@
 {
   "updatedAt": "YYYY-MM-DD HH:mm KST",
-  "criteria": "2,000만 원 미만 · 오토매틱 50시간 이상 또는 허용된 솔라 · 수동 및 일반 배터리 쿼츠 제외 · 36~38mm 우선 · 두께 10mm 미만 선호, 최대 13mm · 시·분·초침 색상 통일 · 선호 다이얼: 블랙·베이지·살몬·순백·블루",
+  "criteria": "2,000만 원 미만 · 오토매틱 50시간 이상 또는 허용된 솔라 · 수동 및 일반 배터리 쿼츠 제외 · 36~38mm 우선 · 두께 10mm 미만 선호, 최대 13mm · 블루 다이얼·초침 등 비선호 색상은 표시 · 선호 다이얼: 블랙·베이지·살몬·순백",
   "_fieldGuide": {
     "sources": "후보는 Instagram·MONOCHROME 등에서 찾고, 사양·가격·구매방법은 공식 제조사와 실제 판매처에서 검증",
     "order": "items는 오래된 순서로 두고 신규 모델을 맨 끝에 추가. 화면은 최신 항목부터 표시",
     "model": "한 모델당 JSON 한 항목. 색상 차이는 중복 항목으로 만들지 않음",
     "size": "지름 · 두께 · 러그투러그 순서로 수치만 기입. 미확인 값은 알수없음",
-    "hands": "다이얼 색상 순서와 동일하게 적음. 추천은 시·분·초침 색상 통일 필수",
+    "hands": "다이얼 색상 순서와 동일하게 적음. 시·분·초침 색이 다르면 '시·분침 실버 · 초침 블루'처럼 명시하고 특이사항에도 비선호 색상을 짧게 알림",
     "band": "브레이슬릿 미세조절은 도구 없이 가능/도구 필요/없음/확인되지 않음 중 검증된 상태로 기입",
     "purchaseRoute": "구매처 또는 구매방법만 기입. 배송·반품 조건은 specialNotes",
     "price": "공식 원화 가격은 리테일가 ₩..., 해외 가격은 리테일가 $... (약 ₩...). 환율·관부가세 정보는 specialNotes",
     "variantLinks": "여러 색상이면 dial과 hands를 같은 순서로 쉼표로 나열하고 [{dial,url}]로 각 제품 페이지 연결. 한 색상이면 생략",
     "lifecycle": "visible=N은 삭제가 아니라 비노출 기록. 재등록 금지. firstSeenAt부터 30일 후 미고정 항목만 N으로 변경. pinned=true는 만료 제외",
-    "image": "실제 제품 HTTPS 이미지 또는 assets/ 경로. imageCredit은 사진 옆에 표시될 짧은 출처, imageSourceUrl은 원본 페이지"
+    "image": "실제 제품 HTTPS 이미지 또는 assets/ 경로. imageCredit은 사진 옆에 표시될 짧은 출처, imageSourceUrl은 원본 페이지",
+    "updatedAt": "실제 추천 검토·업로드 시각을 YYYY-MM-DD HH:mm KST 형식으로 기록. 자동 갱신과 수동 수정 모두 적용",
+    "watchTargets": "감시할 브랜드·모델·무브먼트의 watchFor, currentFinding, sourceUrl 기록. 매일 공식 사양으로 재검증하고, 실제 추천 항목은 items에 추가"
   },
   "items": [
     {
@@ -64,6 +66,24 @@
       "imageCredit": "Longines",
       "imageSourceUrl": "https://www.longines.com/kr/p/watch-conquest-l3-720-4-02-6",
       "specialNotes": "공식몰 무료 배송 안내"
+    }
+  ],
+  "watchTargets": [
+    {
+      "id": "tag-heuer-carrera",
+      "brand": "TAG HEUER",
+      "model": "Carrera · Carrera Date",
+      "watchFor": "36~38mm 오토매틱 중 파워리저브 50시간 이상 신형",
+      "currentFinding": "레퍼런스별 공식 사양 확인",
+      "sourceUrl": "https://www.tagheuer.com/"
+    },
+    {
+      "id": "movement-and-brand-watch",
+      "brand": "CITIZEN · ORIENT · 기타",
+      "model": "50시간 이상 신형 오토매틱·허용 솔라",
+      "watchFor": "Sellita SW200-2 Power+, La Joux-Perret G100, Miyota 9085, 시티즌·오리엔트·스와치그룹 신형을 제품별 검증",
+      "currentFinding": "블루 다이얼·초침은 배제 대신 명확히 표시",
+      "sourceUrl": "https://citizen.jp/"
     }
   ]
 }
