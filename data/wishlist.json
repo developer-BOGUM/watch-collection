@@ -118,6 +118,23 @@
       "specialNotes": "미착용",
       "price": "리테일가 CHF 1,950 (약 ₩3,110,000)",
       "url": "https://vulcain.ch/products/skindiver-mark-2-black"
+    },
+    {
+      "id": "longines-l37644507",
+      "brand": "LONGINES",
+      "model": "Legend Diver 39mm",
+      "image": "https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-longines-legend-diver-l3-764-4-50-7-e543e2-hero.png?w=1200",
+      "imageCredit": "Longines",
+      "imageSourceUrl": "https://www.longines.com/kr/p/watch-longines-legend-diver-l3-764-4-50-7",
+      "size": "39mm · 12.7mm · 47mm",
+      "dial": "블랙",
+      "hands": "실버",
+      "band": "스틸 브레이슬릿 · 미세조절 가능",
+      "movement": "오토매틱 · 칼리버 L888 · 약 72시간",
+      "purchaseMethod": "론진 코리아 공식 온라인 부티크",
+      "specialNotes": "공식몰 무료 배송·반품 안내",
+      "price": "리테일가 ₩5,600,000",
+      "url": "https://www.longines.com/kr/p/watch-longines-legend-diver-l3-764-4-50-7"
     }
   ]
 }
