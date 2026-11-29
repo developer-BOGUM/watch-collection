@@ -98,24 +98,14 @@
       box.append(strong, detail);
       grid.append(box);
     }
-    function fact(list, label, value, wide = false, variants = []) {
+    function fact(list, label, value, wide = false) {
       if (!value) return;
       const row = document.createElement("div");
       row.className = wide ? "fact wide" : "fact";
       const name = document.createElement("dt");
       name.textContent = label;
       const content = document.createElement("dd");
-      if (variants.length) {
-        variants.forEach((variant, index) => {
-          if (index) content.append(document.createTextNode(", "));
-          const link = document.createElement("a");
-          link.href = variant.url;
-          link.target = "_blank";
-          link.rel = "noopener noreferrer";
-          link.textContent = variant.dial;
-          content.append(link);
-        });
-      } else content.textContent = value;
+      content.textContent = value;
       row.append(name, content);
       list.append(row);
     }
@@ -166,7 +156,7 @@
       const facts = document.createElement("dl");
       facts.className = "facts";
       fact(facts, "규격", item.size);
-      fact(facts, "다이얼", item.dial, false, item.variantLinks || []);
+      fact(facts, "다이얼", item.dial);
       fact(facts, "핸즈", item.hands, true);
       fact(facts, "밴드", item.band);
       fact(facts, "무브먼트", item.movement);
