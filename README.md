@@ -21,7 +21,8 @@ GitHub Pages 시계 컬렉션: [사이트 열기](https://developer-bogum.github
 - 수동 와인딩 및 일반 배터리 쿼츠 제외
 - 솔라는 중앙 초침이 없거나 메카솔라·스몰 세컨즈 방식만 허용
 - 36~38mm 우선, 두께 10mm 미만 선호, 13mm 초과 제외
-- 한국 구매 가능 여부와 원화 가격, 구매 경로 확인. 무료 반품은 확인된 경우에만 표시
+- 블랙·베이지·살몬·순백·블루 다이얼 선호
+- 한국 구매 가능 여부와 원화 가격, 구매방법 확인. 무료 반품은 확인된 경우에만 표시
 - 직구는 한국 배송, 관부가세, 반품 배송 부담 확인
 - 시·분·초침 색상이 다른 모델은 추천하지 않음
 
@@ -36,6 +37,9 @@ GitHub Pages 시계 컬렉션: [사이트 열기](https://developer-bogum.github
 - Rolex Oyster Perpetual 36: https://www.rolex.com/ko-kr/watches/oyster-perpetual/m126000-0014
 - Hamilton Khaki Field Auto H70455533: https://www.hamiltonwatch.com/ko-kr/h70455533-khaki-field-auto.html
 - Longines Conquest L3.720.4.02.6: https://www.longines.com/kr/p/watch-conquest-l3-720-4-02-6
+- Longines Conquest Heritage L1.649.4.52.6: https://www.longines.com/kr/p/watch-conquest-heritage-l1-649-4-52-6
+- Longines Conquest Heritage L1.649.4.92.6: https://www.longines.com/kr/p/watch-conquest-heritage-l1-649-4-92-6
+- Rolex 위시 카드의 투명 배경 사진: https://www.robertgatwardjewellers.co.uk/products/oyster-perpetual-36-m126000-0014
 
 브랜드 사진의 권리는 각 권리자에게 있습니다.
 
