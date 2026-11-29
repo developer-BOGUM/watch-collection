@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#111719">
-  <meta name="description" content="시계 추천, 위시 리스트, 구매 리시트를 한곳에서 확인하는 개인 컬렉션.">
+  <meta name="description" content="시계 추천, 위시 리스트, 구매 리스트를 한곳에서 확인하는 개인 컬렉션.">
   <title>WATCH LOG — 시계 컬렉션</title>
   <style>
     :root{color-scheme:dark;--bg:#101617;--panel:#1b2425;--line:#344143;--text:#f3f2ea;--muted:#aeb9b7;--accent:#e7bb7b;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Noto Sans KR",sans-serif}
@@ -20,7 +20,7 @@
   </style>
 </head>
 <body>
-  <header class="site-header"><div class="wrap top"><a class="brand" href="#top">WATCH <span>LOG</span></a><nav class="top-nav" aria-label="목록 바로가기"><a href="#recommendations">추천 리스트</a><a href="#wishlist">위시 리스트</a><a href="#receipts">구매 리시트</a></nav></div></header>
+  <header class="site-header"><div class="wrap top"><a class="brand" href="#top">WATCH <span>LOG</span></a><nav class="top-nav" aria-label="목록 바로가기"><a href="#recommendations">추천 리스트</a><a href="#wishlist">위시 리스트</a><a href="#receipts">구매 리스트</a></nav></div></header>
   <div class="wrap" id="top">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
@@ -36,7 +36,7 @@
       <div class="tabs" role="tablist" aria-label="시계 목록">
         <button class="tab" type="button" role="tab" id="tab-recommendations" aria-controls="recommendations" aria-selected="true" tabindex="0" data-tab="recommendations">추천 리스트 <span class="tab-count" id="recommendation-count">0</span></button>
         <button class="tab" type="button" role="tab" id="tab-wishlist" aria-controls="wishlist" aria-selected="false" tabindex="-1" data-tab="wishlist">위시 리스트 <span class="tab-count" id="wishlist-count">0</span></button>
-        <button class="tab" type="button" role="tab" id="tab-receipts" aria-controls="receipts" aria-selected="false" tabindex="-1" data-tab="receipts">구매 리시트 <span class="tab-count" id="receipt-count">0</span></button>
+        <button class="tab" type="button" role="tab" id="tab-receipts" aria-controls="receipts" aria-selected="false" tabindex="-1" data-tab="receipts">구매 리스트 <span class="tab-count" id="receipt-count">0</span></button>
       </div>
       <section class="panel" id="recommendations" role="tabpanel" aria-labelledby="tab-recommendations"><div class="grid" id="recommendation-grid" aria-live="polite"></div></section>
       <section class="panel" id="wishlist" role="tabpanel" aria-labelledby="tab-wishlist" hidden><div class="grid" id="wishlist-grid" aria-live="polite"></div></section>
@@ -192,7 +192,7 @@
     }
     load("data/recommendations.json", "recommendation-grid", "recommendation-count", "recommendations", "추천 후보가 없습니다.", "새 후보를 확인하고 있습니다.");
     load("data/wishlist.json", "wishlist-grid", "wishlist-count", "wishlist", "위시 리스트가 비어 있습니다.", "담아둘 시계를 채팅에서 알려주세요.");
-    load("data/purchases.json", "receipt-grid", "receipt-count", "receipts", "구매 리시트가 비어 있습니다.", "구매한 시계를 알려주시면 기록해 둘게요.");
+    load("data/purchases.json", "receipt-grid", "receipt-count", "receipts", "구매 리스트가 비어 있습니다.", "구매한 시계를 알려주시면 기록해 둘게요.");
   </script>
 </body>
 </html>
