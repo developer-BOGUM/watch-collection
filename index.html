@@ -158,18 +158,14 @@
       fact(facts, "핸즈", item.hands, true);
       fact(facts, "밴드", item.band);
       fact(facts, "무브먼트", item.movement);
-      if (type !== "receipts") {
-        fact(facts, "구매방법", item.purchaseRoute, true);
-      } else if (type === "receipts") {
-        fact(facts, "구매일", item.purchaseDate);
-        fact(facts, "구매처", item.seller);
-      }
+      if (type === "receipts") fact(facts, "구매일", item.purchaseDate);
+      fact(facts, "구매방법", item.purchaseMethod || item.purchaseRoute || item.seller, true);
       const foot = document.createElement("div");
       foot.className = "card-foot";
       const price = document.createElement("span");
       price.className = "price";
-      price.textContent = item.purchasePrice || item.price || "가격 미기록";
-      foot.append(price);
+      price.textContent = item.purchasePrice || item.price || "";
+      if (price.textContent) foot.append(price);
       if (item.url && /^https:\/\/[^ ]+$/i.test(item.url)) {
         const link = document.createElement("a");
         link.href = item.url;
