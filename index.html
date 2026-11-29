@@ -214,7 +214,7 @@
         if (!response.ok) throw new Error("load failed");
         const data = await response.json();
         const rawItems = Array.isArray(data.items) ? (type === "recommendations" ? data.items.filter(item => item.visible !== "N") : data.items) : [];
-        const items = type === "recommendations" ? groupRecommendations(rawItems) : rawItems;
+        const items = type === "recommendations" ? groupRecommendations(rawItems).reverse() : [...rawItems].reverse();
         document.getElementById(countId).textContent = items.length;
         grid.replaceChildren();
         if (!items.length) empty(grid, emptyTitle, emptyDescription);
