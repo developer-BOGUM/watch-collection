@@ -7,6 +7,7 @@ GitHub Pages 시계 컬렉션: [사이트 열기](https://developer-bogum.github
 탭 순서는 **추천 리스트 → 위시 리스트 → 구매 리스트**입니다. 상단 배너에는 롤렉스 Oyster Perpetual 36 블랙 다이얼(126000-0014)을 표시하며, 같은 모델을 위시 리스트에도 담았습니다.
 
 - `data/recommendations.json`: 매일 한국 시간 오전 9시에 조사·갱신하는 추천 후보
+- `data/recommendations.example.json`: 추천 카드 입력용 JSON 예시. 자동 갱신은 이 형식을 읽고 `data/recommendations.json`만 수정
 - `data/wishlist.json`: 사용자가 요청해서 담아둔 관심 시계
 - `data/purchases.json`: 구매한 시계의 구매 기록
 - `assets/`: 사이트에 표시되는 이미지
@@ -30,7 +31,7 @@ GitHub Pages 시계 컬렉션: [사이트 열기](https://developer-bogum.github
 
 ## 제품 사진 출처
 
-제품 사진을 표시용 WebP로 줄여 저장했습니다. 원본과 제품 정보는 각 제조사 공식 페이지에서 확인할 수 있습니다.
+현재 제품 사진은 표시용 WebP로 줄여 저장했습니다. 새 추천의 사진은 기존 `assets/` 파일이나 공식 사이트의 HTTPS 이미지 URL을 `image`에 넣을 수 있습니다. 카드 이미지 옆의 `사진: 브랜드`를 누르면 원본 출처로 이동합니다.
 
 - Rolex Oyster Perpetual 36: https://www.rolex.com/ko-kr/watches/oyster-perpetual/m126000-0014
 - Hamilton Khaki Field Auto H70455533: https://www.hamiltonwatch.com/ko-kr/h70455533-khaki-field-auto.html
