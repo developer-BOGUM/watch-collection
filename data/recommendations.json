@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30 00:17 KST",
+  "updatedAt": "2026-11-30 19:06 KST",
   "criteria": "2,000만 원 미만 · 오토매틱 50시간 이상 또는 허용된 솔라 · 수동 및 일반 배터리 쿼츠 제외 · 크기는 정보로만 표시 · 블루 다이얼·초침 등 비선호 색상은 표시 · 선호 다이얼: 블랙·베이지·살몬·순백",
   "items": [
     {
@@ -85,6 +85,26 @@
       "pinned": false,
       "visible": "Y",
       "specialNotes": "해밀턴 한국 공식몰 입고 예정 · 네이버 공식몰에서 확인한 샴페인 골드 H32435520은 현재 품절"
+    },
+    {
+      "id": "tuseno-shellback-gmt-2026",
+      "brand": "TUSENÖ",
+      "model": "Shellback GMT",
+      "image": "https://tuseno.com/cdn/shop/files/Shellback_GMT-white-front_600x.png?v=1795096010",
+      "imageCredit": "Tusenö",
+      "imageSourceUrl": "https://tuseno.com/en-kr/collections/shellback-gmt/products/shellback-gmt-white",
+      "size": "39mm · 10.85mm(크리스털 제외) · 47mm · 알수없음",
+      "dial": "프로즌 화이트, 블루, 그린",
+      "hands": "건메탈 · GMT 레드, 알수없음 · GMT 레드, 알수없음 · GMT 오렌지",
+      "band": "스틸 브레이슬릿 · 무공구 9mm 미세조절",
+      "movement": "오토매틱 · Sellita SW330-2 Elaboré · 56시간",
+      "purchaseRoute": "Tusenö 공식 온라인몰 · 12월 3일 한국 직배송 예약 주문",
+      "price": "리테일가 $1,195(약 ₩1,603,000) / 예약가 $1,095(약 ₩1,469,000) / 선착순 $1,045(약 ₩1,401,000)",
+      "url": "https://tuseno.com/en-kr/collections/shellback-gmt",
+      "firstSeenAt": "2026-11-30",
+      "pinned": false,
+      "visible": "Y",
+      "specialNotes": "현재 예약 개시 전 · 2026년 12월 3일 예약 개시 · 2027년 7~8월 출고 예정. 화이트 GMT 레드, 블루 GMT 레드, 그린 GMT 오렌지로 핸즈 색상 불일치. 블루·그린 시·분·초침 색상은 공식 자료에서 미확인. 한국 무료 배송, 관부가세 별도 가능, 해외 반품 수수료 $60. 원화 환산은 2026-11-30 달러당 약 ₩1,341 기준."
     }
   ],
   "watchTargets": [
