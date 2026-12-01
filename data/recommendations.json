@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01 09:03 KST",
+  "updatedAt": "2026-12-02 08:59 KST",
   "criteria": "2,000만 원 미만 · 오토매틱 50시간 이상 또는 허용된 솔라 · 수동 및 일반 배터리 쿼츠 제외 · 크기는 정보로만 표시 · 블루 다이얼·초침 등 비선호 색상은 표시 · 선호 다이얼: 블랙·베이지·살몬·순백",
   "items": [
     {
@@ -145,6 +145,46 @@
       "pinned": false,
       "visible": "Y",
       "specialNotes": "100개 한정 · 2026년 12월 중순 발송 예정. 전 세계 배송 무료. 한국 세금·관부가세 포함 여부는 결제 단계에서 확인. 30일 반품은 미착용·브레이슬릿 미조정 등 조건 적용. 케이스 내부 티타늄 컨테이너 사용. 원화 환산은 2026-12-01 달러당 약 ₩1,335 기준."
+    },
+    {
+      "id": "furlan-marri-community-design-lab-2026",
+      "brand": "FURLAN MARRI",
+      "model": "Community Design Lab",
+      "image": "https://cdn.sanity.io/images/8c019h2s/production/3772756376445aeb6189ebd890c336e0d7b7b15e-2560x2560.png?fm=webp&h=2560&q=90&w=2560",
+      "imageCredit": "Furlan Marri",
+      "imageSourceUrl": "https://www.furlanmarri.com/products/community-design-lab",
+      "size": "38mm · 10.5mm · 46mm · 알수없음",
+      "dial": "스카이 블루/네이비",
+      "hands": "실버",
+      "band": "스카이 블루·네이비 가죽 스트랩 2종 · 핀 버클(미세조절 없음)",
+      "movement": "오토매틱 · La Joux-Perret G101 · 68시간",
+      "purchaseRoute": "Furlan Marri 공식 온라인몰 · 한국 직배송 예약 주문",
+      "price": "리테일가 $1,712 (약 ₩2,272,000)",
+      "url": "https://www.furlanmarri.com/products/community-design-lab",
+      "firstSeenAt": "2026-12-02",
+      "pinned": false,
+      "visible": "Y",
+      "specialNotes": "2026년 12월 11일 15시(CET)까지 예약 판매. 주문 순서에 따라 2027년 5월 초 또는 6월 초부터 발송 예정. 한국 배송은 관부가세·수입세 미포함(수령 시 납부). 반품 배송비 고객 부담이며 반품 가능 여부는 판매 약관 확인. 원화 환산은 2026-12-02 달러당 약 ₩1,327 기준."
+    },
+    {
+      "id": "longines-conquest-chrono-ski-edition-2027-l38371229",
+      "brand": "LONGINES",
+      "model": "Conquest Chrono Ski Edition 2027 (L3.837.1.22.9)",
+      "image": "https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-conquest-chrono-ski-edition-2027-l3-837-1-22-9-73ac7a-hero.png?w=1200",
+      "imageCredit": "Longines",
+      "imageSourceUrl": "https://www.longines.com/kr/p/watch-conquest-chronograph-l3-837-1-22-9",
+      "size": "41mm · 14.75mm · 알수없음 · 104g",
+      "dial": "화이트(블랙 서브다이얼)",
+      "hands": "그레이 · 크로노 초침 끝 블루",
+      "band": "블랙 러버 스트랩 · 티타늄 폴딩 버클(미세조절 가능, 도구 사용 여부 미확인)",
+      "movement": "오토매틱 · 칼리버 L688.5 · 약 66시간",
+      "purchaseRoute": "론진 코리아 공식 판매점 · 재고 문의 후 구매",
+      "price": "리테일가 ₩6,700,000",
+      "url": "https://www.longines.com/kr/p/watch-conquest-chronograph-l3-837-1-22-9",
+      "firstSeenAt": "2026-12-02",
+      "pinned": false,
+      "visible": "Y",
+      "specialNotes": "2,027개 한정. 티타늄 케이스·카본 베젤(비선호 소재). 크로노 초침·카운터 핸즈의 블루 팁은 시·분침 색상과 불일치. 한국 공식몰에는 판매점 검색으로 안내되며 온라인 주문·매장 재고는 미확인."
     }
   ],
   "watchTargets": [
@@ -161,7 +201,7 @@
       "brand": "JUNGHANS",
       "model": "max bill Automatic 38mm",
       "watchFor": "38mm 오토매틱, 파워리저브 50시간 이상인 신형",
-      "currentFinding": "현재 확인한 J800.1 모델은 38시간",
+      "currentFinding": "2026-12-02 재확인: max bill Automatic 제품 목록에 27/7806.02가 2026년 12월 입고 예정으로 표시. 기존 확인 J800.1 모델은 38시간이므로 추천 조건 미달",
       "sourceUrl": "https://junghans.de/en/watches/junghans-max-bill/max-bill-automatic/max-bill-automatic-4"
     },
     {
@@ -169,7 +209,7 @@
       "brand": "KUOE KYOTO",
       "model": "50시간 이상 오토매틱",
       "watchFor": "한국 공식몰에 판매되는 50시간 이상 신형만 확인. 해외 공식몰·직구 모델은 추천하지 않음",
-      "currentFinding": "2026-12-01 재확인: 한국 공식몰 90-006 목록에 80시간/Miyota 9085 신형은 확인되지 않음. 39mm 블랙·아이보리 라지는 품절. 글로벌 예약 모델은 추천 비노출 유지",
+      "currentFinding": "2026-12-02 재확인: 한국 공식몰 90-006 목록에 80시간/Miyota 9085 신형은 확인되지 않음. 39mm 블랙·아이보리 라지는 품절. 글로벌 예약 모델은 추천 비노출 유지",
       "sourceUrl": "https://kuoe-kr.com/category/90-006/43/"
     },
     {
@@ -177,7 +217,7 @@
       "brand": "CITIZEN · ORIENT · 기타",
       "model": "50시간 이상 신형 오토매틱·허용 솔라",
       "watchFor": "Sellita SW200-2 Power+, La Joux-Perret G100, Miyota 9085와 시티즌·오리엔트의 레퍼런스별 공식 파워리저브. 스와치그룹 신제품도 확인. 시티즌 Eco-Drive는 중앙 초침 없는 모델·메카솔라·스몰세컨즈만",
-      "currentFinding": "2026-11-30 확인: Citizen Series 8 831 신형은 42시간으로 제외. Orient 공식 뉴스의 최근 공지는 10월 6일이며 9월 가을/겨울 신제품 발표 이후 새 공지는 확인되지 않음. Miyota 9085·SW200-2 Power+·G100 신규 적용 제품은 레퍼런스별 재확인 필요 2026-12-01: Formex Essence 39 Castle Rock에 SW200-2 Power+ 신규 적용 확인(65시간, COSC), 추천 등록.",
+      "currentFinding": "2026-11-30 확인: Citizen Series 8 831 신형은 42시간으로 제외. Orient 공식 뉴스의 최근 공지는 10월 6일이며 9월 가을/겨울 신제품 발표 이후 새 공지는 확인되지 않음. Miyota 9085·SW200-2 Power+·G100 신규 적용 제품은 레퍼런스별 재확인 필요 2026-12-01: Formex Essence 39 Castle Rock에 SW200-2 Power+ 신규 적용 확인(65시간, COSC), 추천 등록. 2026-12-02: Furlan Marri Community Design Lab에 La Joux-Perret G101 68시간 적용 확인. G100과 별개 모델.",
       "sourceUrl": "https://orient-watch.com/en/news/"
     },
     {
@@ -193,7 +233,7 @@
       "brand": "ORIS",
       "model": "Divers Sixty-Five Calibre 400 38mm",
       "watchFor": "한국 공식몰 판매 및 재입고, 신규 색상",
-      "currentFinding": "2026-12-01 재확인: 한국 공식몰 레퍼런스 01 400 7774 4057-07 8 19 18, 120시간, ₩5,650,000. 현재 재고 없음. 기존 모델의 재소개는 신제품으로 등록하지 않음",
+      "currentFinding": "2026-12-02 재확인: 한국 공식몰 레퍼런스 01 400 7774 4057-07 8 19 18, 120시간, ₩5,650,000. 현재 재고 없음. 기존 모델의 재소개는 신제품으로 등록하지 않음",
       "sourceUrl": "https://www.oris.ch/ko-KR/product/watch/divers/divers-sixty-five-calibre-400/01-400-7774-4057-07-8-19-18"
     }
   ]
