@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03 18:08 KST",
+  "updatedAt": "2026-12-05 02:37 KST",
   "criteria": "2,000만 원 미만 · 오토매틱 50시간 이상 또는 허용된 솔라 · 수동 및 일반 배터리 쿼츠 제외 · 크기는 정보로만 표시 · 블루 다이얼·초침 등 비선호 색상은 표시 · 선호 다이얼: 블랙·베이지·살몬·순백",
   "items": [
     {
@@ -189,6 +189,26 @@
       "specialNotes": "2,027개 한정. 티타늄 케이스·카본 베젤(비선호 소재). 크로노 초침·카운터 핸즈의 블루 팁은 시·분침 색상과 불일치. 한국 공식몰에는 판매점 검색으로 안내되며 온라인 주문·매장 재고는 미확인.",
       "hiddenReason": "사용자 요청",
       "hiddenAt": "2026-12-02"
+    },
+    {
+      "id": "nivada-super-antarctic-100-years-stone-dials",
+      "brand": "NIVADA GRENCHEN",
+      "model": "Super Antarctic 100 Years 38mm",
+      "image": "https://nivadagrenchenofficial.com/cdn/shop/files/super-antarctic-100-years-blue-aventurine-black-racing-strap.png?v=1796138817",
+      "imageCredit": "Nivada Grenchen",
+      "imageSourceUrl": "https://nivadagrenchenofficial.com/products/super-antarctic-blue-aventurine-100-years-38mm",
+      "size": "38mm · 11.95mm · 45mm · 알수없음",
+      "dial": "블루 어벤추린, 그린 어벤추린, 타이거아이, 메테오라이트",
+      "hands": "실버, 실버, 실버, 실버",
+      "band": "스틸 비즈 오브 라이스 브레이슬릿 · 미세조절 미확인 / 블랙 레이싱 가죽 스트랩 · 버클 미확인",
+      "movement": "오토매틱 · La Joux-Perret G101 · 68시간",
+      "purchaseRoute": "Nivada Grenchen 공식 온라인몰 · 한국 주소 국제배송 주문",
+      "price": "리테일가 $1,680(가죽, 약 ₩2,221,000) / $1,880(브레이슬릿, 약 ₩2,485,000)",
+      "url": "https://nivadagrenchenofficial.com/collections/super-antarctic-100-years",
+      "firstSeenAt": "2026-12-05",
+      "pinned": false,
+      "visible": "Y",
+      "specialNotes": "다이얼별 100개 한정, 공식몰 주문 가능. 천연석 무늬는 제품마다 다름. 국제배송 무료, 한국 수입 관부가세 별도 가능. 원화 환산은 2026-12-04 달러당 약 ₩1,322 기준."
     }
   ],
   "watchTargets": [
@@ -221,7 +241,7 @@
       "brand": "CITIZEN · ORIENT · 기타",
       "model": "50시간 이상 신형 오토매틱·허용 솔라",
       "watchFor": "Sellita SW200-2 Power+, La Joux-Perret G100, Miyota 9085와 시티즌·오리엔트의 레퍼런스별 공식 파워리저브. 스와치그룹 신제품도 확인. 시티즌 Eco-Drive는 중앙 초침 없는 모델·메카솔라·스몰세컨즈만",
-      "currentFinding": "2026-11-30 확인: Citizen Series 8 831 신형은 42시간으로 제외. Orient 공식 뉴스의 최근 공지는 10월 6일이며 9월 가을/겨울 신제품 발표 이후 새 공지는 확인되지 않음. Miyota 9085·SW200-2 Power+·G100 신규 적용 제품은 레퍼런스별 재확인 필요 2026-12-01: Formex Essence 39 Castle Rock에 SW200-2 Power+ 신규 적용 확인(65시간, COSC), 추천 등록. 2026-12-02: Furlan Marri Community Design Lab에 La Joux-Perret G101 68시간 적용 확인. G100과 별개 모델.",
+      "currentFinding": "2026-11-30 확인: Citizen Series 8 831 신형은 42시간으로 제외. Orient 공식 뉴스의 최근 공지는 10월 6일이며 9월 가을/겨울 신제품 발표 이후 새 공지는 확인되지 않음. Miyota 9085·SW200-2 Power+·G100 신규 적용 제품은 레퍼런스별 재확인 필요 2026-12-01: Formex Essence 39 Castle Rock에 SW200-2 Power+ 신규 적용 확인(65시간, COSC), 추천 등록. 2026-12-02: Furlan Marri Community Design Lab에 La Joux-Perret G101 68시간 적용 확인. G100과 별개 모델. 2026-12-05: Nivada Grenchen Super Antarctic 100 Years의 La Joux-Perret G101 68시간 신규 적용 4색 확인, 추천 등록(https://nivadagrenchenofficial.com/collections/super-antarctic-100-years).",
       "sourceUrl": "https://orient-watch.com/en/news/"
     },
     {
