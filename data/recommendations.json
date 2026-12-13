@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13 11:55 KST",
+  "updatedAt": "2026-12-13 12:03 KST",
   "criteria": "2,000만 원 미만 · 오토매틱 50시간 이상 또는 허용된 솔라 · 수동 및 일반 배터리 쿼츠 제외 · 크기는 정보로만 표시 · 블루 다이얼·초침 등 비선호 색상은 표시 · 선호 다이얼: 블랙·베이지·살몬·순백",
   "items": [
     {
@@ -236,10 +236,10 @@
       "id": "formex-essence-fortyone-space-rock-033416191100",
       "brand": "FORMEX",
       "model": "Essence FortyOne Automatic Chronometer Space Rock 41mm (0334.1.6191.100)",
-      "image": "https://cdn11.bigcommerce.com/s-uok04hg6nb/images/stencil/500x659/products/1184/5642/0334.1.6191.100__74805.1796791855.jpg?c=1",
+      "image": "assets/formex-essence-41-space-rock-cutout.webp",
       "imageCredit": "Formex",
       "imageSourceUrl": "https://formexwatch.com/watches/essence-41-automatic-chronometer-space-rock/",
-      "size": "41mm · 10.6mm · 46.5mm · 알수없음",
+      "size": "41mm · 10.6mm · 46.5mm",
       "dial": "실버(뮤오니오날루스타 운석)",
       "hands": "건메탈",
       "band": "스틸 브레이슬릿 · 무공구 0/3/6mm 미세조절",
@@ -256,10 +256,10 @@
       "id": "formex-essence-leggera-fortyone-space-rock-033146191911",
       "brand": "FORMEX",
       "model": "Essence Leggera FortyOne Automatic Chronometer Space Rock 41mm (0331.4.6191.911)",
-      "image": "https://cdn11.bigcommerce.com/s-uok04hg6nb/images/stencil/500x659/products/1185/5643/0331.4.6191.911__05705.1796792140.jpg?c=1",
+      "image": "assets/formex-essence-leggera-41-space-rock-cutout.webp",
       "imageCredit": "Formex",
       "imageSourceUrl": "https://formexwatch.com/watches/essence-leggera-41-automatic-chronometer-space-rock/",
-      "size": "41mm · 11mm · 46mm · 알수없음",
+      "size": "41mm · 11mm · 46mm",
       "dial": "실버(뮤오니오날루스타 운석)",
       "hands": "건메탈",
       "band": "블랙 탄성 나일론 훅앤루프 스트랩 · 무공구 길이 조절",
