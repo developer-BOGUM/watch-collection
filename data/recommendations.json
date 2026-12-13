@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06 13:11 KST",
+  "updatedAt": "2026-12-13 11:55 KST",
   "criteria": "2,000만 원 미만 · 오토매틱 50시간 이상 또는 허용된 솔라 · 수동 및 일반 배터리 쿼츠 제외 · 크기는 정보로만 표시 · 블루 다이얼·초침 등 비선호 색상은 표시 · 선호 다이얼: 블랙·베이지·살몬·순백",
   "items": [
     {
@@ -231,6 +231,46 @@
       "specialNotes": "100개 한정. 블루 분침(비선호), 디지털 시창·중앙 초 표시 디스크 방식. 공식몰 전 세계 무료 보험 배송, 스위스 발송. 한국 수입 시 부가세·관부가세 별도. 원화 환산은 ECB 2026-12-04 기준 CHF당 약 ₩1,545.67.",
       "hiddenReason": "사용자 요청",
       "hiddenAt": "2026-12-06"
+    },
+    {
+      "id": "formex-essence-fortyone-space-rock-033416191100",
+      "brand": "FORMEX",
+      "model": "Essence FortyOne Automatic Chronometer Space Rock 41mm (0334.1.6191.100)",
+      "image": "https://cdn11.bigcommerce.com/s-uok04hg6nb/images/stencil/500x659/products/1184/5642/0334.1.6191.100__74805.1796791855.jpg?c=1",
+      "imageCredit": "Formex",
+      "imageSourceUrl": "https://formexwatch.com/watches/essence-41-automatic-chronometer-space-rock/",
+      "size": "41mm · 10.6mm · 46.5mm · 알수없음",
+      "dial": "실버(뮤오니오날루스타 운석)",
+      "hands": "건메탈",
+      "band": "스틸 브레이슬릿 · 무공구 0/3/6mm 미세조절",
+      "movement": "오토매틱 · Sellita SW200-2 Power+ · 65시간 · COSC",
+      "purchaseRoute": "Formex 공식 온라인몰 · 한국 직배송 예약 주문",
+      "price": "리테일가 $2,490 (약 ₩3,300,000)",
+      "url": "https://formexwatch.com/watches/essence-41-automatic-chronometer-space-rock/",
+      "firstSeenAt": "2026-12-13",
+      "pinned": false,
+      "visible": "Y",
+      "specialNotes": "연간 100개 한정. 2027년 1월 말부터 주문 순서대로 발송 예정. 운석 무늬는 제품마다 다름. 케이스 내부 2등급 티타늄 컨테이너 사용. 전 세계 무료 배송, 배송일부터 30일 무료 반품 안내. 한국 세금·관부가세 포함 여부는 결제 단계에서 확인. 원화 환산은 ECB 2026-12-11 기준 달러당 약 ₩1,325.50."
+    },
+    {
+      "id": "formex-essence-leggera-fortyone-space-rock-033146191911",
+      "brand": "FORMEX",
+      "model": "Essence Leggera FortyOne Automatic Chronometer Space Rock 41mm (0331.4.6191.911)",
+      "image": "https://cdn11.bigcommerce.com/s-uok04hg6nb/images/stencil/500x659/products/1185/5643/0331.4.6191.911__05705.1796792140.jpg?c=1",
+      "imageCredit": "Formex",
+      "imageSourceUrl": "https://formexwatch.com/watches/essence-leggera-41-automatic-chronometer-space-rock/",
+      "size": "41mm · 11mm · 46mm · 알수없음",
+      "dial": "실버(뮤오니오날루스타 운석)",
+      "hands": "건메탈",
+      "band": "블랙 탄성 나일론 훅앤루프 스트랩 · 무공구 길이 조절",
+      "movement": "오토매틱 · Sellita SW200-2 Power+ · 65시간 · COSC",
+      "purchaseRoute": "Formex 공식 온라인몰 · 한국 직배송 예약 주문",
+      "price": "리테일가 $2,310 (약 ₩3,062,000)",
+      "url": "https://formexwatch.com/watches/essence-leggera-41-automatic-chronometer-space-rock/",
+      "firstSeenAt": "2026-12-13",
+      "pinned": false,
+      "visible": "Y",
+      "specialNotes": "연간 100개 한정. 2027년 1월 말부터 주문 순서대로 발송 예정. 운석 무늬는 제품마다 다름. 카본 복합소재 케이스·2등급 티타늄 내부 컨테이너(티타늄 비선호). 전 세계 무료 배송, 배송일부터 30일 무료 반품 안내. 한국 세금·관부가세 포함 여부는 결제 단계에서 확인. 원화 환산은 ECB 2026-12-11 기준 달러당 약 ₩1,325.50."
     }
   ],
   "watchTargets": [
@@ -263,7 +303,7 @@
       "brand": "CITIZEN · ORIENT · 기타",
       "model": "50시간 이상 신형 오토매틱·허용 솔라",
       "watchFor": "Sellita SW200-2 Power+, La Joux-Perret G100, Miyota 9085와 시티즌·오리엔트의 레퍼런스별 공식 파워리저브. 스와치그룹 신제품도 확인. 시티즌 Eco-Drive는 중앙 초침 없는 모델·메카솔라·스몰세컨즈만",
-      "currentFinding": "2026-11-30 확인: Citizen Series 8 831 신형은 42시간으로 제외. Orient 공식 뉴스의 최근 공지는 10월 6일이며 9월 가을/겨울 신제품 발표 이후 새 공지는 확인되지 않음. Miyota 9085·SW200-2 Power+·G100 신규 적용 제품은 레퍼런스별 재확인 필요 2026-12-01: Formex Essence 39 Castle Rock에 SW200-2 Power+ 신규 적용 확인(65시간, COSC), 추천 등록. 2026-12-02: Furlan Marri Community Design Lab에 La Joux-Perret G101 68시간 적용 확인. G100과 별개 모델. 2026-12-05: Nivada Grenchen Super Antarctic 100 Years의 La Joux-Perret G101 68시간 신규 적용 4색 확인, 추천 등록(https://nivadagrenchenofficial.com/collections/super-antarctic-100-years). 2026-12-06: Gagà Laboratorio Labormatic Arabia(LMAR-001)에 La Joux-Perret G100 68시간 신규 적용, 공식몰 한국 직배송 확인 후 추천 등록(https://gagalaboratorio.com/en/thearabia).",
+      "currentFinding": "2026-11-30 확인: Citizen Series 8 831 신형은 42시간으로 제외. Orient 공식 뉴스의 최근 공지는 10월 6일이며 9월 가을/겨울 신제품 발표 이후 새 공지는 확인되지 않음. Miyota 9085·SW200-2 Power+·G100 신규 적용 제품은 레퍼런스별 재확인 필요 2026-12-01: Formex Essence 39 Castle Rock에 SW200-2 Power+ 신규 적용 확인(65시간, COSC), 추천 등록. 2026-12-02: Furlan Marri Community Design Lab에 La Joux-Perret G101 68시간 적용 확인. G100과 별개 모델. 2026-12-05: Nivada Grenchen Super Antarctic 100 Years의 La Joux-Perret G101 68시간 신규 적용 4색 확인, 추천 등록(https://nivadagrenchenofficial.com/collections/super-antarctic-100-years). 2026-12-06: Gagà Laboratorio Labormatic Arabia(LMAR-001)에 La Joux-Perret G100 68시간 신규 적용, 공식몰 한국 직배송 확인 후 추천 등록(https://gagalaboratorio.com/en/thearabia). 2026-12-13: Formex Essence FortyOne·Leggera FortyOne Space Rock에 SW200-2 Power+ 65시간 신규 적용, 한국 직배송 예약 판매 확인 후 추천 등록(https://formexwatch.com/watches/essence-41-automatic-chronometer-space-rock/). Orient Star Skeleton RE-BR0001N은 12월 10일 판매 개시했으나 수동 와인딩으로 제외(https://orient-watch.com/en/orientstar/special/orient-star-skeleton-2026aw/).",
       "sourceUrl": "https://orient-watch.com/en/news/"
     },
     {
