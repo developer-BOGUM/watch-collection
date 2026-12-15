@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13 13:08 KST",
+  "updatedAt": "2026-12-15 09:00 KST",
   "criteria": "2,000만 원 미만 · 오토매틱 50시간 이상 또는 허용된 솔라 · 수동 및 일반 배터리 쿼츠 제외 · 크기는 정보로만 표시 · 블루 다이얼·초침 등 비선호 색상은 표시 · 선호 다이얼: 블랙·베이지·살몬·순백",
   "items": [
     {
@@ -277,6 +277,26 @@
       "specialNotes": "연간 100개 한정. 2027년 1월 말부터 주문 순서대로 발송 예정. 운석 무늬는 제품마다 다름. 카본 복합소재 케이스·2등급 티타늄 내부 컨테이너(티타늄 비선호). 전 세계 무료 배송, 배송일부터 30일 무료 반품 안내. 한국 세금·관부가세 포함 여부는 결제 단계에서 확인. 원화 환산은 ECB 2026-12-11 기준 달러당 약 ₩1,325.50.",
       "hiddenReason": "사용자 요청 · 40mm 초과",
       "hiddenAt": "2026-12-13"
+    },
+    {
+      "id": "tissot-prx-auto-chrono-t1374271104101",
+      "brand": "TISSOT",
+      "model": "PRX Automatic Chronograph 42mm · T137.427.11.041.01",
+      "image": "https://www.tissotwatches.com/on/demandware.static/-/Sites-Tissot-Catalogue/default/dwf4ca1403/product-pictures/c930d457-0897-4b27-9e43-8c43d4a8c40a_T137-427-11-041-01_Shadow.png",
+      "imageCredit": "Tissot",
+      "imageSourceUrl": "https://www.tissotwatches.com/ko-kr/T1374271104101.html",
+      "size": "42mm · 14.54mm · 46.5mm · 184g",
+      "dial": "블루 그라데이션",
+      "hands": "실버",
+      "band": "스틸 브레이슬릿 · 버터플라이 클라스프 · 미세조절 확인되지 않음",
+      "movement": "오토매틱 · Valjoux A05.H31 · 60시간(공식 설명)",
+      "purchaseRoute": "티쏘 코리아 공식 온라인몰",
+      "specialNotes": "블루 그라데이션 다이얼. 공식몰 무료 배송·반품 안내. 공식 설명은 60시간, 사양표는 68시간으로 상이.",
+      "price": "리테일가 ₩3,180,000",
+      "url": "https://www.tissotwatches.com/ko-kr/T1374271104101.html",
+      "firstSeenAt": "2026-12-15",
+      "pinned": false,
+      "visible": "Y"
     }
   ],
   "watchTargets": [
@@ -285,7 +305,7 @@
       "brand": "TAG HEUER",
       "model": "Carrera · Carrera Date",
       "watchFor": "36~38mm 오토매틱, 파워리저브 50시간 이상인 정확한 레퍼런스",
-      "currentFinding": "현재 확인한 Carrera Date 36mm WBN2310.BA0001은 42시간. 구형 56시간 안내와 혼동하지 않도록 레퍼런스별 공식 사양 재확인",
+      "currentFinding": "현재 확인한 Carrera Date 36mm WBN2310.BA0001은 42시간. 구형 56시간 안내와 혼동하지 않도록 레퍼런스별 공식 사양 재확인 2026-12-15 공식 페이지 재확인: WBN2310.BA0001은 42시간으로 조건 미달.",
       "sourceUrl": "https://www.tagheuer.com/us/en/timepieces/collections/tag-heuer-carrera/36-mm-calibre-7-automatic/WBN2310.BA0001.html"
     },
     {
@@ -293,7 +313,7 @@
       "brand": "JUNGHANS",
       "model": "max bill Automatic 38mm",
       "watchFor": "38mm 오토매틱, 파워리저브 50시간 이상인 신형",
-      "currentFinding": "2026-12-02 재확인: max bill Automatic 제품 목록에 27/7806.02가 2026년 12월 입고 예정으로 표시. 기존 확인 J800.1 모델은 38시간이므로 추천 조건 미달",
+      "currentFinding": "2026-12-02 재확인: max bill Automatic 제품 목록에 27/7806.02가 2026년 12월 입고 예정으로 표시. 기존 확인 J800.1 모델은 38시간이므로 추천 조건 미달 2026-12-15 공식 페이지 재확인: 27/7806.02에 J800.1, 38시간으로 조건 미달.",
       "sourceUrl": "https://junghans.de/en/watches/junghans-max-bill/max-bill-automatic/max-bill-automatic-4"
     },
     {
@@ -309,7 +329,7 @@
       "brand": "CITIZEN · ORIENT · 기타",
       "model": "50시간 이상 신형 오토매틱·허용 솔라",
       "watchFor": "Sellita SW200-2 Power+, La Joux-Perret G100, Miyota 9085와 시티즌·오리엔트의 레퍼런스별 공식 파워리저브. 스와치그룹 신제품도 확인. 시티즌 Eco-Drive는 중앙 초침 없는 모델·메카솔라·스몰세컨즈만",
-      "currentFinding": "2026-11-30 확인: Citizen Series 8 831 신형은 42시간으로 제외. Orient 공식 뉴스의 최근 공지는 10월 6일이며 9월 가을/겨울 신제품 발표 이후 새 공지는 확인되지 않음. Miyota 9085·SW200-2 Power+·G100 신규 적용 제품은 레퍼런스별 재확인 필요 2026-12-01: Formex Essence 39 Castle Rock에 SW200-2 Power+ 신규 적용 확인(65시간, COSC), 추천 등록. 2026-12-02: Furlan Marri Community Design Lab에 La Joux-Perret G101 68시간 적용 확인. G100과 별개 모델. 2026-12-05: Nivada Grenchen Super Antarctic 100 Years의 La Joux-Perret G101 68시간 신규 적용 4색 확인, 추천 등록(https://nivadagrenchenofficial.com/collections/super-antarctic-100-years). 2026-12-06: Gagà Laboratorio Labormatic Arabia(LMAR-001)에 La Joux-Perret G100 68시간 신규 적용, 공식몰 한국 직배송 확인 후 추천 등록(https://gagalaboratorio.com/en/thearabia). 2026-12-13: Formex Essence FortyOne·Leggera FortyOne Space Rock에 SW200-2 Power+ 65시간 신규 적용, 한국 직배송 예약 판매 확인 후 추천 등록(https://formexwatch.com/watches/essence-41-automatic-chronometer-space-rock/). Orient Star Skeleton RE-BR0001N은 12월 10일 판매 개시했으나 수동 와인딩으로 제외(https://orient-watch.com/en/orientstar/special/orient-star-skeleton-2026aw/).",
+      "currentFinding": "2026-11-30 확인: Citizen Series 8 831 신형은 42시간으로 제외. Orient 공식 뉴스의 최근 공지는 10월 6일이며 9월 가을/겨울 신제품 발표 이후 새 공지는 확인되지 않음. Miyota 9085·SW200-2 Power+·G100 신규 적용 제품은 레퍼런스별 재확인 필요 2026-12-01: Formex Essence 39 Castle Rock에 SW200-2 Power+ 신규 적용 확인(65시간, COSC), 추천 등록. 2026-12-02: Furlan Marri Community Design Lab에 La Joux-Perret G101 68시간 적용 확인. G100과 별개 모델. 2026-12-05: Nivada Grenchen Super Antarctic 100 Years의 La Joux-Perret G101 68시간 신규 적용 4색 확인, 추천 등록(https://nivadagrenchenofficial.com/collections/super-antarctic-100-years). 2026-12-06: Gagà Laboratorio Labormatic Arabia(LMAR-001)에 La Joux-Perret G100 68시간 신규 적용, 공식몰 한국 직배송 확인 후 추천 등록(https://gagalaboratorio.com/en/thearabia). 2026-12-13: Formex Essence FortyOne·Leggera FortyOne Space Rock에 SW200-2 Power+ 65시간 신규 적용, 한국 직배송 예약 판매 확인 후 추천 등록(https://formexwatch.com/watches/essence-41-automatic-chronometer-space-rock/). Orient Star Skeleton RE-BR0001N은 12월 10일 판매 개시했으나 수동 와인딩으로 제외(https://orient-watch.com/en/orientstar/special/orient-star-skeleton-2026aw/). 2026-12-15 Orient 공식 뉴스 재확인: 최신 12월 10일 공지는 수동 와인딩 Orient Star Skeleton 출시 소식으로 추천 조건 미달.",
       "sourceUrl": "https://orient-watch.com/en/news/"
     },
     {
@@ -325,8 +345,16 @@
       "brand": "ORIS",
       "model": "Divers Sixty-Five Calibre 400 38mm",
       "watchFor": "한국 공식몰 판매 및 재입고, 신규 색상",
-      "currentFinding": "2026-12-02 재확인: 한국 공식몰 레퍼런스 01 400 7774 4057-07 8 19 18, 120시간, ₩5,650,000. 현재 재고 없음. 기존 모델의 재소개는 신제품으로 등록하지 않음",
+      "currentFinding": "2026-12-02 재확인: 한국 공식몰 레퍼런스 01 400 7774 4057-07 8 19 18, 120시간, ₩5,650,000. 현재 재고 없음. 기존 모델의 재소개는 신제품으로 등록하지 않음 2026-12-15 한국 공식몰 재확인: 38mm·120시간·₩5,650,000, 재고 없음.",
       "sourceUrl": "https://www.oris.ch/ko-KR/product/watch/divers/divers-sixty-five-calibre-400/01-400-7774-4057-07-8-19-18"
+    },
+    {
+      "id": "archimede-1950-2-37mm",
+      "brand": "ARCHIMEDE",
+      "model": "1950-2 37mm",
+      "watchFor": "1950-2의 37mm 버전 공식 발표·판매 개시 여부, SW200-2 Power+ 65시간 및 한국 구매방법 확인",
+      "currentFinding": "2026-12-15 확인: 공식 1950-2 목록은 40mm 제품 5종. 공식 37mm 목록에는 1950-3·1950-4만 있고 1950-2 37mm는 확인되지 않음. 1950-2 기존 40mm 제품은 SW200-2 Power+ 65시간.",
+      "sourceUrl": "https://www.archimede-watches.com/1950/1950-2/"
     }
   ]
 }
