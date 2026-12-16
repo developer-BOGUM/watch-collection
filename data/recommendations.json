@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16 10:17 KST",
+  "updatedAt": "2026-12-17 00:27 KST",
   "criteria": "2,000만 원 미만 · 오토매틱 50시간 이상 또는 허용된 솔라 · 수동 및 일반 배터리 쿼츠 제외 · 크기는 정보로만 표시 · 블루 다이얼·초침 등 비선호 색상은 표시 · 선호 다이얼: 블랙·베이지·살몬·순백",
   "items": [
     {
@@ -373,6 +373,26 @@
       "price": "리테일가 ¥37,400 (약 ₩310,000)",
       "url": "https://orient-watch.com/ja/orient/collection/classic/bambino-38/RN-WK0004L/",
       "firstSeenAt": "2026-12-16",
+      "pinned": true,
+      "visible": "Y"
+    },
+    {
+      "id": "aquastar-model-60-re-edition-mkii-black",
+      "brand": "AQUASTAR",
+      "model": "Model 60 Re-Edition MKII 37mm",
+      "image": "https://aquastar.ch/wp-content/uploads/2025/11/20230416_Aquastar_1-Edit-TROPIC-1-scaled.jpg",
+      "imageCredit": "Aquastar",
+      "imageSourceUrl": "https://aquastar.ch/product/aquastar-model-60-re-edition/",
+      "size": "37mm · 11mm · 47mm · 알수없음",
+      "dial": "블랙",
+      "hands": "실버",
+      "band": "Tropic 러버 스트랩 · Seatbelt NATO 스트랩 동봉",
+      "movement": "오토매틱 · La Joux-Perret G100 · 68시간",
+      "purchaseRoute": "Aquastar 공식 온라인몰 한국 직배송",
+      "specialNotes": "한국 배송비 $49 · 관부가세 별도",
+      "price": "리테일가 $1,290 (약 ₩1,740,000)",
+      "url": "https://aquastar.ch/product/aquastar-model-60-re-edition/",
+      "firstSeenAt": "2026-12-17",
       "pinned": true,
       "visible": "Y"
     }
