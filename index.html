@@ -159,6 +159,7 @@
       fact(facts, "핸즈", item.hands, true);
       fact(facts, "밴드", item.band);
       fact(facts, "무브먼트", item.movement);
+      if (type === "recommendations") fact(facts, "고정", item.pinned === true ? "Y · 30일 후에도 표시" : "N · 등록 후 30일");
       if (type === "receipts") fact(facts, "구매일", item.purchaseDate);
       fact(facts, "구매방법", item.purchaseMethod || item.purchaseRoute || item.seller, true);
       fact(facts, "특이사항", item.specialNotes || "-", true);
@@ -193,7 +194,7 @@
         }
         if (!response.ok) throw new Error("load failed");
         const data = await response.json();
-        const rawItems = Array.isArray(data.items) ? (type === "recommendations" ? data.items.filter(item => item.visible !== "N") : data.items) : [];
+        const rawItems = Array.isArray(data.items) ? (type === "recommendations" ? data.items.filter(item => item.visible !== "N" || (item.pinned === true && item.hiddenReason === "30일 만료")) : data.items) : [];
         const items = [...rawItems].reverse();
         document.getElementById(countId).textContent = items.length;
         grid.replaceChildren();
