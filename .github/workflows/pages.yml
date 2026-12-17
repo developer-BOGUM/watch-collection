@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 concurrency:
@@ -28,5 +29,19 @@ jobs:
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
+      - name: Wait for Pages artifact
+        uses: actions/github-script@v7
+        with:
+          script: |
+            for (let attempt = 0; attempt < 12; attempt++) {
+              const { data } = await github.rest.actions.listWorkflowRunArtifacts({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                run_id: context.runId
+              });
+              if (data.artifacts.some(artifact => artifact.name === 'github-pages')) return;
+              await new Promise(resolve => setTimeout(resolve, 5000));
+            }
+            core.setFailed('Pages artifact did not become available in time');
       - id: deployment
         uses: actions/deploy-pages@v4
