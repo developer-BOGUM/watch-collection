@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19 10:04 KST",
+  "updatedAt": "2026-12-19 10:11 KST",
   "criteria": "2,000만 원 미만 · 오토매틱 50시간 이상 또는 허용된 솔라 · 수동 및 일반 배터리 쿼츠 제외 · 크기는 정보로만 표시 · 블루 다이얼·초침 등 비선호 색상은 표시 · 선호 다이얼: 블랙·베이지·살몬·순백",
   "items": [
     {
@@ -413,7 +413,7 @@
       "price": "공식 리테일가 €3,680(실버, 약 ₩5,298,000) / €3,760(그린, 약 ₩5,413,000)",
       "url": "https://nomos-glashuette.com/en/tangente/tangente-neomatik-38-update-147",
       "firstSeenAt": "2026-12-19",
-      "pinned": false,
+      "pinned": true,
       "visible": "Y"
     }
   ],
@@ -484,4 +484,3 @@
     }
   ]
 }
-
