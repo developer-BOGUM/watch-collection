@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19 10:11 KST",
+  "updatedAt": "2026-12-19 10:50 KST",
   "criteria": "2,000만 원 미만 · 오토매틱 50시간 이상 또는 허용된 솔라 · 수동 및 일반 배터리 쿼츠 제외 · 크기는 정보로만 표시 · 블루 다이얼·초침 등 비선호 색상은 표시 · 선호 다이얼: 블랙·베이지·살몬·순백",
   "items": [
     {
@@ -380,7 +380,7 @@
       "id": "aquastar-model-60-re-edition-mkii-black",
       "brand": "AQUASTAR",
       "model": "Model 60 Re-Edition MKII 37mm",
-      "image": "https://aquastar.ch/wp-content/uploads/2025/11/20230416_Aquastar_1-Edit-TROPIC-1-scaled.jpg",
+      "image": "assets/aquastar-model-60-mkii-cutout.png",
       "imageCredit": "Aquastar",
       "imageSourceUrl": "https://aquastar.ch/product/aquastar-model-60-re-edition/",
       "size": "37mm · 11mm · 47mm · 알수없음",
@@ -400,7 +400,7 @@
       "id": "nomos-tangente-neomatik-38-update-147-148",
       "brand": "NOMOS",
       "model": "Tangente neomatik 38 Update",
-      "image": "https://cdn.nomos-glashuette.com/img/f=scale-down,w=1024,bg=gray,sf=png/webshop/7f/99/47/1776110705/0147_Tangente_neomatik_38_Update_2d-front-masked.jpg",
+      "image": "assets/nomos-tangente-neomatik-38-update-147-cutout.png",
       "imageCredit": "NOMOS Glashütte",
       "imageSourceUrl": "https://nomos-glashuette.com/en/tangente/tangente-neomatik-38-update-147",
       "size": "38.5mm · 7.4mm · 47.3mm",
@@ -484,3 +484,4 @@
     }
   ]
 }
+
