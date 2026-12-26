@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 12:00 KST",
+  "updatedAt": "2026-12-26 15:55 KST",
   "criteria": "2,000만 원 미만 · 오토매틱 50시간 이상 또는 허용된 솔라 · 수동 및 일반 배터리 쿼츠 제외 · 크기는 정보로만 표시 · 블루 다이얼·초침 등 비선호 색상은 표시 · 선호 다이얼: 블랙·베이지·살몬·순백",
   "items": [
     {
@@ -435,6 +435,46 @@
       "firstSeenAt": "2026-12-26",
       "pinned": false,
       "visible": "Y"
+    },
+    {
+      "id": "omega-speedmaster-38-32430385001002",
+      "brand": "OMEGA",
+      "model": "Speedmaster 38 · 324.30.38.50.01.002",
+      "image": "https://www.omegawatches.co.kr/media/catalog/product/o/m/omega-speedmaster-38-co-axial-chronometer-chronograph-38-mm-32430385001002-61c6ec.png?w=1024",
+      "imageCredit": "OMEGA",
+      "imageSourceUrl": "https://www.omegawatches.co.kr/watch-omega-speedmaster-38-co-axial-chronometer-chronograph-38-mm-32430385001002",
+      "size": "38mm · 14.75mm · 44.96mm · 약 137g",
+      "dial": "블랙",
+      "hands": "화이트",
+      "band": "18mm · 스틸 브레이슬릿 · 간편 조정 장치",
+      "movement": "오토매틱 · 오메가 3332 · 52시간",
+      "purchaseRoute": "오메가 코리아 공식 온라인 부티크",
+      "specialNotes": "공식몰 무료 배송·반품",
+      "price": "리테일가 ₩9,800,000",
+      "url": "https://www.omegawatches.co.kr/watch-omega-speedmaster-38-co-axial-chronometer-chronograph-38-mm-32430385001002",
+      "firstSeenAt": "2026-12-26",
+      "pinned": true,
+      "visible": "Y"
+    },
+    {
+      "id": "seiko-speedtimer-solar-ssc813p1",
+      "brand": "SEIKO",
+      "model": "Prospex Speedtimer Solar Chronograph · SSC813P1",
+      "image": "https://www.seikowatches.com/middleeast-en/-/media/Images/Product--Image/All/Seiko/2022/02/20/04/36/SSC813P1/SSC813P1.png?mh=1200&mw=1200",
+      "imageCredit": "Seiko",
+      "imageSourceUrl": "https://www.seikowatches.com/middleeast-en/products/prospex/ssc813",
+      "size": "39mm · 13.3mm · 45.5mm · 161g",
+      "dial": "화이트 · 블랙 서브다이얼",
+      "hands": "블랙",
+      "band": "20mm · 스틸 브레이슬릿 · 미세조절 확인되지 않음",
+      "movement": "솔라 · V192 · 완충 시 약 6개월",
+      "purchaseRoute": "세이코 부티크 공식 온라인몰",
+      "specialNotes": "중앙 초침은 크로노그래프용 · 시간 초침은 스몰 세컨즈",
+      "price": "리테일가 ₩1,160,000",
+      "url": "https://www.seikoboutique.co.kr/goods/goods_view.php?goodsNo=1000001633",
+      "firstSeenAt": "2026-12-26",
+      "pinned": true,
+      "visible": "Y"
     }
   ],
   "watchTargets": [
@@ -504,4 +544,3 @@
     }
   ]
 }
-
