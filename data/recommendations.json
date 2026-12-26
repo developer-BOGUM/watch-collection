@@ -125,7 +125,7 @@
       "price": "공식몰 예약가 ₩1,003,000",
       "url": "https://tuseno.com/en-kr/products/shellback-black",
       "firstSeenAt": "2026-11-30",
-      "pinned": true,
+      "pinned": false,
       "visible": "Y"
     },
     {
@@ -313,7 +313,7 @@
       "price": "리테일가 ¥49,500 (약 ₩416,000)",
       "url": "https://citizen.jp/shop/collection/g/gCA4764-57A/",
       "firstSeenAt": "2026-12-16",
-      "pinned": true,
+      "pinned": false,
       "visible": "Y"
     },
     {
@@ -373,7 +373,7 @@
       "price": "리테일가 ¥37,400 (약 ₩310,000)",
       "url": "https://orient-watch.com/ja/orient/collection/classic/bambino-38/RN-WK0004L/",
       "firstSeenAt": "2026-12-16",
-      "pinned": true,
+      "pinned": false,
       "visible": "Y"
     },
     {
