@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 10:07 KST",
+  "updatedAt": "2026-12-27 10:09 KST",
   "criteria": "2,000만 원 미만 · 오토매틱 50시간 이상 또는 허용된 솔라 · 수동 및 일반 배터리 쿼츠 제외 · 크기는 정보로만 표시 · 블루 다이얼·초침 등 비선호 색상은 표시 · 선호 다이얼: 블랙·베이지·살몬·순백",
   "items": [
     {
@@ -389,9 +389,9 @@
       "band": "Tropic 러버 스트랩 · Seatbelt NATO 스트랩 동봉",
       "movement": "오토매틱 · La Joux-Perret G100 · 68시간",
       "purchaseRoute": "Aquastar 공식 온라인몰 한국 직배송",
-      "specialNotes": "한국 배송비 $49 · 관부가세 별도",
+      "specialNotes": "한국 배송비 $49 · 관부가세 별도 · 구매 시 G100 68시간 상품인지 확인 (기본 상품 페이지는 SW200-1 38시간)",
       "price": "리테일가 $1,290 (약 ₩1,740,000)",
-      "url": "https://aquastar.ch/product/aquastar-model-60-re-edition/",
+      "url": "https://aquastar.ch/product/aquastar-model-60-re-edition-on-bor-bracelet/",
       "firstSeenAt": "2026-12-17",
       "pinned": true,
       "visible": "Y"
@@ -544,3 +544,4 @@
     }
   ]
 }
+
