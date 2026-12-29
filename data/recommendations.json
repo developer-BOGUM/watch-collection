@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 09:06 KST",
+  "updatedAt": "2026-12-29 09:01 KST",
   "criteria": "2,000만 원 미만 · 오토매틱 50시간 이상 또는 허용된 솔라 · 수동 및 일반 배터리 쿼츠 제외 · 크기는 정보로만 표시 · 블루 다이얼·초침 등 비선호 색상은 표시 · 선호 다이얼: 블랙·베이지·살몬·순백",
   "items": [
     {
@@ -12,7 +12,9 @@
       "imageCredit": "Longines",
       "firstSeenAt": "2026-11-29",
       "pinned": false,
-      "visible": "Y",
+      "visible": "N",
+      "hiddenReason": "30일 만료",
+      "hiddenAt": "2026-12-29",
       "id": "longines-l16494526",
       "model": "Conquest Heritage 38mm",
       "image": "https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-conquest-heritage-l1-649-4-52-6-4d4dc7-hero.png?w=1200",
@@ -475,6 +477,26 @@
       "firstSeenAt": "2026-12-26",
       "pinned": true,
       "visible": "Y"
+    },
+    {
+      "id": "shinola-duck-automatic-9085-s0120498597",
+      "brand": "SHINOLA",
+      "model": "Duck Automatic 9085 38mm · S0120498597",
+      "image": "https://www.shinola.com/cdn/shop/files/9c2e59ff95d65e2512500f8420ad022655520a199b197e1ec4533f62f0c788e4.png?v=1793821646&width=1200",
+      "imageCredit": "Shinola",
+      "imageSourceUrl": "https://www.shinola.com/products/duck-automatic-9085-watch-black",
+      "size": "38mm · 11.2mm · 46.32mm · 알수없음",
+      "dial": "블랙",
+      "hands": "시·분침 실버 · 초침 터쿼이즈/옐로",
+      "band": "20mm · 스틸 H링크 브레이슬릿 · 무공구 미세조절 · 그레이 러버 스트랩 동봉",
+      "movement": "오토매틱 · Miyota 9085 · 약 80시간",
+      "purchaseRoute": "Watches.com 해외배송 주문 또는 Shinola 공식몰 재입고 후 한국 직배송",
+      "specialNotes": "Shinola 공식몰 품절 · Watches.com 판매 중 · 초침은 블루 계열 터쿼이즈·옐로 팁으로 시·분침과 색상 불일치 · 해외배송비는 결제 시 확정 · 관부가세 별도 · 환산 기준 약 $1=₩1,338",
+      "price": "리테일가 $1,095 (약 ₩1,465,000)",
+      "url": "https://www.watches.com/collections/watches/products/shinola-duck-automatic-9085-38mm-black",
+      "firstSeenAt": "2026-12-29",
+      "pinned": false,
+      "visible": "Y"
     }
   ],
   "watchTargets": [
@@ -507,7 +529,7 @@
       "brand": "CITIZEN · ORIENT · 기타",
       "model": "50시간 이상 신형 오토매틱·허용 솔라",
       "watchFor": "Sellita SW200-2 Power+, La Joux-Perret G100, Miyota 9085와 시티즌·오리엔트의 레퍼런스별 공식 파워리저브. 스와치그룹 신제품도 확인. 시티즌 Eco-Drive는 중앙 초침 없는 모델·메카솔라·스몰세컨즈만",
-      "currentFinding": "2026-11-30 확인: Citizen Series 8 831 신형은 42시간으로 제외. Orient 공식 뉴스의 최근 공지는 10월 6일이며 9월 가을/겨울 신제품 발표 이후 새 공지는 확인되지 않음. Miyota 9085·SW200-2 Power+·G100 신규 적용 제품은 레퍼런스별 재확인 필요 2026-12-01: Formex Essence 39 Castle Rock에 SW200-2 Power+ 신규 적용 확인(65시간, COSC), 추천 등록. 2026-12-02: Furlan Marri Community Design Lab에 La Joux-Perret G101 68시간 적용 확인. G100과 별개 모델. 2026-12-05: Nivada Grenchen Super Antarctic 100 Years의 La Joux-Perret G101 68시간 신규 적용 4색 확인, 추천 등록(https://nivadagrenchenofficial.com/collections/super-antarctic-100-years). 2026-12-06: Gagà Laboratorio Labormatic Arabia(LMAR-001)에 La Joux-Perret G100 68시간 신규 적용, 공식몰 한국 직배송 확인 후 추천 등록(https://gagalaboratorio.com/en/thearabia). 2026-12-13: Formex Essence FortyOne·Leggera FortyOne Space Rock에 SW200-2 Power+ 65시간 신규 적용, 한국 직배송 예약 판매 확인 후 추천 등록(https://formexwatch.com/watches/essence-41-automatic-chronometer-space-rock/). Orient Star Skeleton RE-BR0001N은 12월 10일 판매 개시했으나 수동 와인딩으로 제외(https://orient-watch.com/en/orientstar/special/orient-star-skeleton-2026aw/). 2026-12-15 Orient 공식 뉴스 재확인: 최신 12월 10일 공지는 수동 와인딩 Orient Star Skeleton 출시 소식으로 추천 조건 미달. 2026-12-16 확인: Orient 공식 뉴스 최신 제품 공지는 12월 10일의 수동 Orient Star Skeleton. Citizen ATTESA CB3041-53Z는 2027년 1월 출시 예정인 Eco-Drive로, 중앙 초침 및 한국 판매 확인 전에는 추천 보류. 위시 등록된 Orient RN-WK0004L은 중앙 초침 솔라 쿼츠라 추천 조건에서 제외.",
+      "currentFinding": "2026-11-30 확인: Citizen Series 8 831 신형은 42시간으로 제외. Orient 공식 뉴스의 최근 공지는 10월 6일이며 9월 가을/겨울 신제품 발표 이후 새 공지는 확인되지 않음. Miyota 9085·SW200-2 Power+·G100 신규 적용 제품은 레퍼런스별 재확인 필요 2026-12-01: Formex Essence 39 Castle Rock에 SW200-2 Power+ 신규 적용 확인(65시간, COSC), 추천 등록. 2026-12-02: Furlan Marri Community Design Lab에 La Joux-Perret G101 68시간 적용 확인. G100과 별개 모델. 2026-12-05: Nivada Grenchen Super Antarctic 100 Years의 La Joux-Perret G101 68시간 신규 적용 4색 확인, 추천 등록(https://nivadagrenchenofficial.com/collections/super-antarctic-100-years). 2026-12-06: Gagà Laboratorio Labormatic Arabia(LMAR-001)에 La Joux-Perret G100 68시간 신규 적용, 공식몰 한국 직배송 확인 후 추천 등록(https://gagalaboratorio.com/en/thearabia). 2026-12-13: Formex Essence FortyOne·Leggera FortyOne Space Rock에 SW200-2 Power+ 65시간 신규 적용, 한국 직배송 예약 판매 확인 후 추천 등록(https://formexwatch.com/watches/essence-41-automatic-chronometer-space-rock/). Orient Star Skeleton RE-BR0001N은 12월 10일 판매 개시했으나 수동 와인딩으로 제외(https://orient-watch.com/en/orientstar/special/orient-star-skeleton-2026aw/). 2026-12-15 Orient 공식 뉴스 재확인: 최신 12월 10일 공지는 수동 와인딩 Orient Star Skeleton 출시 소식으로 추천 조건 미달. 2026-12-16 확인: Orient 공식 뉴스 최신 제품 공지는 12월 10일의 수동 Orient Star Skeleton. Citizen ATTESA CB3041-53Z는 2027년 1월 출시 예정인 Eco-Drive로, 중앙 초침 및 한국 판매 확인 전에는 추천 보류. 위시 등록된 Orient RN-WK0004L은 중앙 초침 솔라 쿼츠라 추천 조건에서 제외. 2026-12-29: Shinola Duck Automatic 9085(S0120498597) 38mm·약 80시간, 미국 공식몰 품절·Watches.com 판매 중 및 한국 국제배송 경로를 확인해 추천 등록.",
       "sourceUrl": "https://orient-watch.com/en/news/"
     },
     {
