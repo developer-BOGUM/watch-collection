@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 09:01 KST",
+  "updatedAt": "2026-12-30 16:55 KST",
   "criteria": "2,000만 원 미만 · 오토매틱 50시간 이상 또는 허용된 솔라 · 수동 및 일반 배터리 쿼츠 제외 · 크기는 정보로만 표시 · 블루 다이얼·초침 등 비선호 색상은 표시 · 선호 다이얼: 블랙·베이지·살몬·순백",
   "items": [
     {
@@ -85,7 +85,9 @@
       "url": "https://www.hamiltonwatch.com/ko-kr/h32435130-jazzmaster-auto.html",
       "firstSeenAt": "2026-11-30",
       "pinned": false,
-      "visible": "Y",
+      "visible": "N",
+      "hiddenReason": "30일 만료",
+      "hiddenAt": "2026-12-30",
       "specialNotes": "해밀턴 한국 공식몰 입고 예정 · 네이버 공식몰에서 확인한 샴페인 골드 H32435520은 현재 품절"
     },
     {
@@ -128,7 +130,9 @@
       "url": "https://tuseno.com/en-kr/products/shellback-black",
       "firstSeenAt": "2026-11-30",
       "pinned": false,
-      "visible": "Y"
+      "visible": "N",
+      "hiddenReason": "30일 만료",
+      "hiddenAt": "2026-12-30"
     },
     {
       "id": "formex-essence-thirtynine-castle-rock-033996231101",
