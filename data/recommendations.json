@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 16:55 KST",
+  "updatedAt": "2026-12-31 09:00 KST",
   "criteria": "2,000만 원 미만 · 오토매틱 50시간 이상 또는 허용된 솔라 · 수동 및 일반 배터리 쿼츠 제외 · 크기는 정보로만 표시 · 블루 다이얼·초침 등 비선호 색상은 표시 · 선호 다이얼: 블랙·베이지·살몬·순백",
   "items": [
     {
@@ -151,8 +151,10 @@
       "url": "https://formexwatch.com/watches/essence-thirtynine-automatic-chronometer-castle-rock-scottish-watches/",
       "firstSeenAt": "2026-12-01",
       "pinned": false,
-      "visible": "Y",
-      "specialNotes": "100개 한정 · 2026년 12월 중순 발송 예정. 전 세계 배송 무료. 한국 세금·관부가세 포함 여부는 결제 단계에서 확인. 30일 반품은 미착용·브레이슬릿 미조정 등 조건 적용. 케이스 내부 티타늄 컨테이너 사용. 원화 환산은 2026-12-01 달러당 약 ₩1,335 기준."
+      "visible": "N",
+      "specialNotes": "100개 한정 · 2026년 12월 중순 발송 예정. 전 세계 배송 무료. 한국 세금·관부가세 포함 여부는 결제 단계에서 확인. 30일 반품은 미착용·브레이슬릿 미조정 등 조건 적용. 케이스 내부 티타늄 컨테이너 사용. 원화 환산은 2026-12-01 달러당 약 ₩1,335 기준.",
+      "hiddenReason": "30일 만료",
+      "hiddenAt": "2026-12-31"
     },
     {
       "id": "furlan-marri-community-design-lab-2026",
@@ -525,7 +527,7 @@
       "brand": "KUOE KYOTO",
       "model": "50시간 이상 오토매틱",
       "watchFor": "한국 공식몰에 판매되는 50시간 이상 신형만 확인. 해외 공식몰·직구 모델은 추천하지 않음",
-      "currentFinding": "2026-12-02 재확인: 한국 공식몰 90-006 목록에 80시간/Miyota 9085 신형은 확인되지 않음. 39mm 블랙·아이보리 라지는 품절. 글로벌 예약 모델은 추천 비노출 유지 2026-12-16 한국 공식몰 90-006 목록 재확인: 80시간 신형 판매 확인되지 않음.",
+      "currentFinding": "2026-12-02 재확인: 한국 공식몰 90-006 목록에 80시간/Miyota 9085 신형은 확인되지 않음. 39mm 블랙·아이보리 라지는 품절. 글로벌 예약 모델은 추천 비노출 유지 2026-12-16 한국 공식몰 90-006 목록 재확인: 80시간 신형 판매 확인되지 않음. 2026-12-31 한국 공식몰 90-006 재확인: 80시간/Miyota 9085 제품 없음, 39mm 라지 블랙·아이보리 품절.",
       "sourceUrl": "https://kuoe-kr.com/category/90-006/43/"
     },
     {
@@ -533,7 +535,7 @@
       "brand": "CITIZEN · ORIENT · 기타",
       "model": "50시간 이상 신형 오토매틱·허용 솔라",
       "watchFor": "Sellita SW200-2 Power+, La Joux-Perret G100, Miyota 9085와 시티즌·오리엔트의 레퍼런스별 공식 파워리저브. 스와치그룹 신제품도 확인. 시티즌 Eco-Drive는 중앙 초침 없는 모델·메카솔라·스몰세컨즈만",
-      "currentFinding": "2026-11-30 확인: Citizen Series 8 831 신형은 42시간으로 제외. Orient 공식 뉴스의 최근 공지는 10월 6일이며 9월 가을/겨울 신제품 발표 이후 새 공지는 확인되지 않음. Miyota 9085·SW200-2 Power+·G100 신규 적용 제품은 레퍼런스별 재확인 필요 2026-12-01: Formex Essence 39 Castle Rock에 SW200-2 Power+ 신규 적용 확인(65시간, COSC), 추천 등록. 2026-12-02: Furlan Marri Community Design Lab에 La Joux-Perret G101 68시간 적용 확인. G100과 별개 모델. 2026-12-05: Nivada Grenchen Super Antarctic 100 Years의 La Joux-Perret G101 68시간 신규 적용 4색 확인, 추천 등록(https://nivadagrenchenofficial.com/collections/super-antarctic-100-years). 2026-12-06: Gagà Laboratorio Labormatic Arabia(LMAR-001)에 La Joux-Perret G100 68시간 신규 적용, 공식몰 한국 직배송 확인 후 추천 등록(https://gagalaboratorio.com/en/thearabia). 2026-12-13: Formex Essence FortyOne·Leggera FortyOne Space Rock에 SW200-2 Power+ 65시간 신규 적용, 한국 직배송 예약 판매 확인 후 추천 등록(https://formexwatch.com/watches/essence-41-automatic-chronometer-space-rock/). Orient Star Skeleton RE-BR0001N은 12월 10일 판매 개시했으나 수동 와인딩으로 제외(https://orient-watch.com/en/orientstar/special/orient-star-skeleton-2026aw/). 2026-12-15 Orient 공식 뉴스 재확인: 최신 12월 10일 공지는 수동 와인딩 Orient Star Skeleton 출시 소식으로 추천 조건 미달. 2026-12-16 확인: Orient 공식 뉴스 최신 제품 공지는 12월 10일의 수동 Orient Star Skeleton. Citizen ATTESA CB3041-53Z는 2027년 1월 출시 예정인 Eco-Drive로, 중앙 초침 및 한국 판매 확인 전에는 추천 보류. 위시 등록된 Orient RN-WK0004L은 중앙 초침 솔라 쿼츠라 추천 조건에서 제외. 2026-12-29: Shinola Duck Automatic 9085(S0120498597) 38mm·약 80시간, 미국 공식몰 품절·Watches.com 판매 중 및 한국 국제배송 경로를 확인해 추천 등록.",
+      "currentFinding": "2026-11-30 확인: Citizen Series 8 831 신형은 42시간으로 제외. Orient 공식 뉴스의 최근 공지는 10월 6일이며 9월 가을/겨울 신제품 발표 이후 새 공지는 확인되지 않음. Miyota 9085·SW200-2 Power+·G100 신규 적용 제품은 레퍼런스별 재확인 필요 2026-12-01: Formex Essence 39 Castle Rock에 SW200-2 Power+ 신규 적용 확인(65시간, COSC), 추천 등록. 2026-12-02: Furlan Marri Community Design Lab에 La Joux-Perret G101 68시간 적용 확인. G100과 별개 모델. 2026-12-05: Nivada Grenchen Super Antarctic 100 Years의 La Joux-Perret G101 68시간 신규 적용 4색 확인, 추천 등록(https://nivadagrenchenofficial.com/collections/super-antarctic-100-years). 2026-12-06: Gagà Laboratorio Labormatic Arabia(LMAR-001)에 La Joux-Perret G100 68시간 신규 적용, 공식몰 한국 직배송 확인 후 추천 등록(https://gagalaboratorio.com/en/thearabia). 2026-12-13: Formex Essence FortyOne·Leggera FortyOne Space Rock에 SW200-2 Power+ 65시간 신규 적용, 한국 직배송 예약 판매 확인 후 추천 등록(https://formexwatch.com/watches/essence-41-automatic-chronometer-space-rock/). Orient Star Skeleton RE-BR0001N은 12월 10일 판매 개시했으나 수동 와인딩으로 제외(https://orient-watch.com/en/orientstar/special/orient-star-skeleton-2026aw/). 2026-12-15 Orient 공식 뉴스 재확인: 최신 12월 10일 공지는 수동 와인딩 Orient Star Skeleton 출시 소식으로 추천 조건 미달. 2026-12-16 확인: Orient 공식 뉴스 최신 제품 공지는 12월 10일의 수동 Orient Star Skeleton. Citizen ATTESA CB3041-53Z는 2027년 1월 출시 예정인 Eco-Drive로, 중앙 초침 및 한국 판매 확인 전에는 추천 보류. 위시 등록된 Orient RN-WK0004L은 중앙 초침 솔라 쿼츠라 추천 조건에서 제외. 2026-12-29: Shinola Duck Automatic 9085(S0120498597) 38mm·약 80시간, 미국 공식몰 품절·Watches.com 판매 중 및 한국 국제배송 경로를 확인해 추천 등록. 2026-12-31 Orient 공식 뉴스 최신 제품 발표는 12월 10일 수동 와인딩 Skeleton로 조건 미달. Oris Star Edition 35mm(01 733 7813 4151-Set)는 41시간으로 제외.",
       "sourceUrl": "https://orient-watch.com/en/news/"
     },
     {
@@ -549,7 +551,7 @@
       "brand": "ORIS",
       "model": "Divers Sixty-Five Calibre 400 38mm",
       "watchFor": "한국 공식몰 판매 및 재입고, 신규 색상",
-      "currentFinding": "2026-12-02 재확인: 한국 공식몰 레퍼런스 01 400 7774 4057-07 8 19 18, 120시간, ₩5,650,000. 현재 재고 없음. 기존 모델의 재소개는 신제품으로 등록하지 않음 2026-12-15 한국 공식몰 재확인: 38mm·120시간·₩5,650,000, 재고 없음. 2026-12-16 한국 공식몰 재확인: 해당 레퍼런스는 재고 없음. 2026-12-19 한국 공식몰 재확인: 동일 레퍼런스 재고 없음. 2026-12-28 한국 공식몰 재확인: 38mm·120시간 모델은 여전히 재고 없음.",
+      "currentFinding": "2026-12-02 재확인: 한국 공식몰 레퍼런스 01 400 7774 4057-07 8 19 18, 120시간, ₩5,650,000. 현재 재고 없음. 기존 모델의 재소개는 신제품으로 등록하지 않음 2026-12-15 한국 공식몰 재확인: 38mm·120시간·₩5,650,000, 재고 없음. 2026-12-16 한국 공식몰 재확인: 해당 레퍼런스는 재고 없음. 2026-12-19 한국 공식몰 재확인: 동일 레퍼런스 재고 없음. 2026-12-28 한국 공식몰 재확인: 38mm·120시간 모델은 여전히 재고 없음. 2026-12-31 한국 공식몰 재확인: 38mm·120시간·₩5,650,000, 재고 없음.",
       "sourceUrl": "https://www.oris.ch/ko-KR/product/watch/divers/divers-sixty-five-calibre-400/01-400-7774-4057-07-8-19-18"
     },
     {
@@ -557,7 +559,7 @@
       "brand": "ARCHIMEDE",
       "model": "1950-2 37mm",
       "watchFor": "1950-2의 37mm 버전 공식 발표·판매 개시 여부, SW200-2 Power+ 65시간 및 한국 구매방법 확인",
-      "currentFinding": "2026-12-15 확인: 공식 1950-2 목록은 40mm 제품 5종. 공식 37mm 목록에는 1950-3·1950-4만 있고 1950-2 37mm는 확인되지 않음. 1950-2 기존 40mm 제품은 SW200-2 Power+ 65시간. 2026-12-16 공식 목록 재확인: 1950-2는 40mm 제품만 표시, 37mm 목록은 1950-3·1950-4만 표시. 2026-12-19 공식 목록 재확인: 1950-2 37mm는 아직 표시되지 않음. 2026-12-20 공식 1950-2 목록 재확인: 37mm는 아직 없고 40mm만 판매. 별개 신형 1950-3 37mm에는 SW200-2 a Power+ 오토매틱 65시간 옵션(€1,190)이 있으며, 같은 제품 페이지 기본 선택은 SW210 수동이라 구분 필요. 한국 FedEx 배송비 €80 확인. 이미지 투명 PNG 및 실제 추천 카드 검증 전 추천 등록 보류. 2026-12-26: 1950-2 37mm는 공식 목록에서 여전히 확인되지 않음. 별개 모델 1950-3 37mm 블랙·그린 오토매틱 D3 옵션과 한국 직배송, 투명 PNG를 검증해 추천 등록. 2026-12-28 공식 1950-2 목록은 40mm만 표시, 별도 37mm 목록에는 1950-3·1950-4만 표시.",
+      "currentFinding": "2026-12-15 확인: 공식 1950-2 목록은 40mm 제품 5종. 공식 37mm 목록에는 1950-3·1950-4만 있고 1950-2 37mm는 확인되지 않음. 1950-2 기존 40mm 제품은 SW200-2 Power+ 65시간. 2026-12-16 공식 목록 재확인: 1950-2는 40mm 제품만 표시, 37mm 목록은 1950-3·1950-4만 표시. 2026-12-19 공식 목록 재확인: 1950-2 37mm는 아직 표시되지 않음. 2026-12-20 공식 1950-2 목록 재확인: 37mm는 아직 없고 40mm만 판매. 별개 신형 1950-3 37mm에는 SW200-2 a Power+ 오토매틱 65시간 옵션(€1,190)이 있으며, 같은 제품 페이지 기본 선택은 SW210 수동이라 구분 필요. 한국 FedEx 배송비 €80 확인. 이미지 투명 PNG 및 실제 추천 카드 검증 전 추천 등록 보류. 2026-12-26: 1950-2 37mm는 공식 목록에서 여전히 확인되지 않음. 별개 모델 1950-3 37mm 블랙·그린 오토매틱 D3 옵션과 한국 직배송, 투명 PNG를 검증해 추천 등록. 2026-12-28 공식 1950-2 목록은 40mm만 표시, 별도 37mm 목록에는 1950-3·1950-4만 표시. 2026-12-31 공식 목록 재확인: 1950-2는 40mm만, 37mm는 별개 모델 1950-3·1950-4만 표시.",
       "sourceUrl": "https://www.archimede-watches.com/1950/1950-2/"
     },
     {
