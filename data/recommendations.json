@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 09:00 KST",
+  "updatedAt": "2027-01-02 12:58 KST",
   "criteria": "2,000만 원 미만 · 오토매틱 50시간 이상 또는 허용된 솔라 · 수동 및 일반 배터리 쿼츠 제외 · 크기는 정보로만 표시 · 블루 다이얼·초침 등 비선호 색상은 표시 · 선호 다이얼: 블랙·베이지·살몬·순백",
   "items": [
     {
@@ -504,6 +504,26 @@
       "url": "https://www.watches.com/collections/watches/products/shinola-duck-automatic-9085-38mm-black",
       "firstSeenAt": "2026-12-29",
       "pinned": false,
+      "visible": "Y"
+    },
+    {
+      "id": "baltic-hms-003-salmon-black-saffiano",
+      "brand": "BALTIC",
+      "model": "HMS 003 Salmon",
+      "image": "https://cdn.shopify.com/s/files/1/0012/9299/2583/files/hms-salmon-003-face-stitched-saffiano-black.png?v=1689155070&width=1200",
+      "imageCredit": "Baltic",
+      "imageSourceUrl": "https://baltic-watches.com/en/products/hms-003-salmon",
+      "size": "36.5mm · 13mm · 46mm · 알수없음",
+      "dial": "살몬",
+      "hands": "실버",
+      "band": "20mm · 블랙 사피아노 가죽 스트랩 · 미세조절 없음",
+      "movement": "오토매틱 · Miyota 8315 · 60시간",
+      "purchaseRoute": "컬렉터스 스튜디오 재입고 확인 후 발틱 공식몰 직구",
+      "specialNotes": "컬렉터스 스튜디오 현재 품절 · 공식몰 무료 배송·14일 무료 반품 안내 · 관부가세 별도 · 환산액은 2026-12-31 ECB 기준환율 적용",
+      "price": "리테일가 €385 (약 ₩541,000)",
+      "url": "https://baltic-watches.com/en/products/hms-003-salmon",
+      "firstSeenAt": "2027-01-02",
+      "pinned": true,
       "visible": "Y"
     }
   ],
